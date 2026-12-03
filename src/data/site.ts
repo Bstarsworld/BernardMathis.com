@@ -17,8 +17,9 @@ export const ME = {
   },
 };
 
-// Companies and brands Bernard has worked with (logos in /public/logos; no logo = a typeset wordmark)
-export const CLIENTS: { name: string; logo?: string }[] = [
+// Companies and brands Bernard has worked with (logos in /public/logos; no logo = a typeset wordmark;
+// dark = a light logo, shown on a dark tile)
+export const CLIENTS: { name: string; logo?: string; dark?: boolean }[] = [
   { name: 'Warner Music Group', logo: '/logos/warner-music-group.png' },
   { name: 'NBA', logo: '/logos/nba.svg' },
   { name: 'BET Jams', logo: '/logos/bet.jpg' },
@@ -26,8 +27,8 @@ export const CLIENTS: { name: string; logo?: string }[] = [
   { name: 'Beeble AI', logo: '/logos/beeble.svg' },
   { name: 'LyricStudio AI' },
   { name: 'Pultec', logo: '/logos/pultec.jpg' },
-  { name: 'Pressers Radio' },
-  { name: 'Living Your Life Without Limits', logo: '/logos/lylwl.png' },
+  { name: 'Pressers Radio', logo: '/logos/pressers.png', dark: true },
+  { name: 'Living Your Life Without Limits', logo: '/logos/lylwl-white.png', dark: true },
   { name: 'One Twenty Property Care', logo: '/logos/one-twenty.png' },
   { name: 'Déjà Vu Showgirls', logo: '/logos/deja-vu.png' },
 ];
