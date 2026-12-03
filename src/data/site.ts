@@ -1,0 +1,169 @@
+import { WorkItem } from '../types';
+
+export const ME = {
+  name: 'Bernard Mathis',
+  alias: 'Bstar',
+  headline: 'Videographer · Editor · Video Systems Developer',
+  location: 'Los Angeles Area, CA',
+  company: 'Intrepid Media Giant, LLC',
+  email: 'bstarmathis4@gmail.com',
+  phone: '+1-352-434-2445',
+  photo: 'https://assets.zyrosite.com/BOJNKSHI76bv9ceB/img_4249-XxR1T3dNtGWam1Pz.jpg',
+  socials: {
+    linkedin: 'https://www.linkedin.com/in/bstarsworld/',
+    imdb: 'https://www.imdb.com/name/nm13919806/',
+    instagram: 'https://www.instagram.com/bstarsworld',
+    github: 'https://github.com/Bstarsworld',
+  },
+};
+
+// Companies and brands Bernard has worked with (logos in /public/logos; no logo = a typeset wordmark)
+export const CLIENTS: { name: string; logo?: string }[] = [
+  { name: 'Warner Music Group', logo: '/logos/warner-music-group.png' },
+  { name: 'NBA', logo: '/logos/nba.svg' },
+  { name: 'BET Jams', logo: '/logos/bet.jpg' },
+  { name: 'Cloud Microphones', logo: '/logos/cloud-microphones.png' },
+  { name: 'Beeble AI', logo: '/logos/beeble.svg' },
+  { name: 'LyricStudio AI' },
+  { name: 'Pultec', logo: '/logos/pultec.jpg' },
+  { name: 'Pressers Radio' },
+  { name: 'Living Your Life Without Limits', logo: '/logos/lylwl.png' },
+  { name: 'One Twenty Property Care', logo: '/logos/one-twenty.png' },
+  { name: 'Déjà Vu Showgirls', logo: '/logos/deja-vu.png' },
+];
+
+// The Studio's 3D animation templates (silent loops in /public/media)
+export const LOOPS = [
+  { id: '3d-diorama', title: 'Tiny Diorama', note: 'A miniature world acts out a service in steps.' },
+  { id: '3d-blocks', title: 'Toy Blocks', note: 'Any numbers said become towers that drop in with weight.' },
+  { id: '3d-gallery', title: 'Museum Gallery', note: 'A list or timeline, one lit exhibit per point.' },
+  { id: '3d-exploded', title: 'Exploded View', note: 'A house comes apart into the systems named.' },
+  { id: '3d-voxel-house', title: 'Voxel Build', note: 'A cube model builds itself in stages, word by word.' },
+  { id: '3d-butterfly', title: 'Any-Subject Voxel', note: 'Egg → larva → wings: whatever the speaker is talking about.' },
+  { id: '3d-stack', title: 'Layer Stack', note: 'Anything taken apart into its layers, each labelled.' },
+  { id: '3d-posters', title: 'Icon Posters', note: '2,400 subjects drawn as screen-print posters.' },
+  { id: '3d-brands', title: 'Brand Wall', note: 'Real logos of the companies named, on the word.' },
+];
+
+// Finished edits made by the Studio (vertical, with sound)
+export const EDITS = [
+  { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'A diorama visit and a voxel house that builds itself over "prevent, protect, preserve."' },
+  { id: 'edit-bernard-liquidglass', title: 'One Twenty Property Care', style: 'Liquid Glass', note: 'Frosted-glass cards, kinetic titles and the same 3D cutaways in a calmer look.' },
+  { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system: a museum of the steps.' },
+];
+
+export const STUDIO_STEPS = [
+  { k: 'Footage or a topic', d: 'A raw talking-head take, a shoot of a real experiment, or just a niche to make videos about.' },
+  { k: 'Every word, timed', d: 'The most accurate speech model available, word by word, spelled exactly right.' },
+  { k: 'An AI storyboard', d: 'Every line gets a visual that matches what is said, then a second AI reviews it for relevance and spelling.' },
+  { k: 'Custom 3D & motion', d: 'Photographed 3D scenes rendered for that video alone, real company logos, kinetic type and sound design.' },
+  { k: 'Mastered & ready', d: 'Loudness-mastered, captioned and exported for every vertical platform, or back to back on Autopilot.' },
+];
+
+export const STUDIO_STATS = [
+  { n: 9, suffix: '', label: '3D animation looks' },
+  { n: 2400, suffix: '+', label: 'icon subjects it can draw' },
+  { n: 5800, suffix: '+', label: 'brand logos it can find' },
+  { n: 2, suffix: '/hr', label: 'finished videos on Autopilot' },
+];
+
+// Content 101: screenshots in /public/shots
+export const C101 = {
+  url: 'https://content101.app',
+  shots: [
+    { src: '/shots/c101-landing.jpg', t: 'The landing page' },
+    { src: '/shots/c101-portal.jpg', t: 'Student Portal' },
+    { src: '/shots/c101-director-storyboard.jpg', t: 'Director: the storyboard you approve' },
+    { src: '/shots/c101-director-before-after.jpg', t: 'Director: before and after' },
+    { src: '/shots/c101-director-finished.jpg', t: 'Director: a finished frame' },
+    { src: '/shots/c101-captions.jpg', t: 'Captions' },
+    { src: '/shots/c101-shorts.jpg', t: 'Shorts editor' },
+    { src: '/shots/c101-relight.jpg', t: 'Relight' },
+    { src: '/shots/c101-color.jpg', t: 'Color Grader' },
+    { src: '/shots/c101-coach.jpg', t: 'Camera Coach' },
+    { src: '/shots/c101-upscale.jpg', t: 'Upscale' },
+    { src: '/shots/c101-first-cut.jpg', t: 'First Cut' },
+    { src: '/shots/c101-planner.jpg', t: 'Planner' },
+    { src: '/shots/c101-quad.jpg', t: 'The Quad' },
+    { src: '/shots/previs-set.jpg', t: 'Previs Studio: a 3D set' },
+    { src: '/shots/previs-multiview.jpg', t: 'Previs Studio: multi-camera view' },
+    { src: '/shots/previs-stage.jpg', t: 'Previs Studio: the stage' },
+    { src: '/shots/previs-glass.jpg', t: 'Previs Studio: through the glass' },
+  ],
+};
+
+// The bigger systems Bernard built
+export const BUILDS = [
+  {
+    id: 'mission',
+    name: 'Mission Control',
+    kicker: 'Live operations console',
+    text: 'The cockpit of the Studio: live GPU, CPU, memory, storage and network gauges, every job in the queue, and a flight recorder that catches every error in full so nothing breaks silently.',
+    shot: '/shots/studio-mission.jpg',
+  },
+  {
+    id: 'autopilot',
+    name: 'Money Printer AI · Autopilot',
+    kicker: 'Hands-free video production',
+    text: 'Type a niche and flip one switch. It ranks video ideas by what advertisers pay, writes the script, records an AI avatar, edits it with 3D animation and lands finished videos in a folder, back to back, until you switch it off.',
+    shot: '/shots/studio-autopilot.jpg',
+  },
+  {
+    id: 'vaultos',
+    name: 'VaultOS',
+    kicker: 'Search your footage like Google',
+    text: 'A private search engine for a whole video library: type "a laugh by the window" or a line someone said, and it jumps to the exact moment. It runs entirely on my own hardware, never touches the originals, and keeps indexing new footage as it lands.',
+  },
+  {
+    id: 'row3d',
+    name: 'Row 3D',
+    kicker: 'Built for my wife',
+    text: 'My wife is in fashion design school, so I built her a 3D tool for her design work: something made for one person, by someone who wanted her to have the best tools in the class.',
+  },
+  {
+    id: 'cloud',
+    name: 'Intrepid Cloud',
+    kicker: 'A filmmaker\'s own cloud',
+    text: 'Self-hosted media infrastructure I run: footage ingest with automatic proxies, private storage, client delivery at videos.intrepidcloud.net and an AI filmmaking course at course.intrepidcloud.net.',
+  },
+  {
+    id: 'sign',
+    name: 'Sign and Send',
+    kicker: 'Paperwork, signed',
+    text: 'Send releases and contracts, collect signatures in the browser and keep the signed copy. Dozens of ready templates, built into Content 101 and open-sourced on GitHub.',
+  },
+];
+
+// Smaller tools and plugins (no internals, just what they do)
+export const TOOLBOX = [
+  { name: 'LensLook', kind: 'DaVinci Resolve plugin', text: 'Vintage lens character: halation, bloom, glare, vignette and chromatic aberration, with 8 presets.' },
+  { name: 'AutoPod Pro', kind: 'Resolve tool', text: 'A free multicam podcast auto-editor that cuts to whoever is talking.' },
+  { name: 'SafeZonesPro', kind: 'Framing overlays', text: 'Exact safe zones for TikTok, Reels, Shorts and LinkedIn so nothing hides under the UI.' },
+  { name: 'TimeshiftPro', kind: 'Look effect', text: 'A shutter-desync look for stylized motion cadence.' },
+  { name: 'FC_GH6', kind: 'Exposure LUT', text: 'A false-color LUT for the Lumix GH6, checked against the manual: 18% gray at 42 IRE.' },
+  { name: 'Vega', kind: 'Local AI assistant', text: 'An AI editing assistant that works alongside DaVinci Resolve, offline and private.' },
+  { name: 'INTERCHANGE', kind: 'Browser app', text: 'Converts recording sessions between digital audio workstations, right in the browser.' },
+  { name: 'Camera Coach', kind: 'Content 101', text: 'Points a camera at you and coaches framing, light and exposure in real time.' },
+  { name: 'Relight', kind: 'Content 101', text: 'Re-lights a finished shot with new key lights and moods after it was filmed.' },
+  { name: 'Previs Studio', kind: 'Content 101', text: 'Builds 3D sets and camera views to plan a shoot before anyone arrives.' },
+];
+
+// Filmmaking work (YouTube)
+export const WORK: WorkItem[] = [
+  { id: 'violet', title: 'Science with Violet', category: 'podcasts-series', categoryLabel: 'Kids science series', description: 'A kids\' science series with my daughter Violet: real experiments, really learned, then polished with the Studio.', detailedNote: 'Created, filmed and produced by Bernard Mathis.', videoId: '26jqBzR2NXs', videoType: 'regular', tags: ['Series', 'Education'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/26jqBzR2NXs/hqdefault.jpg', featured: true },
+  { id: 'cypher', title: 'The Presser\'s Rookie Class Cypher', category: 'music-videos', categoryLabel: 'Music video · Cypher', description: 'A cypher with independent artists: stylized lighting and multi-angle performance coverage.', videoId: 'lwpFjt9YLD8', videoType: 'regular', tags: ['Cypher', 'Performance'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/lwpFjt9YLD8/hqdefault.jpg', featured: true },
+  { id: 'childish', title: 'Childish — Music Video', category: 'music-videos', categoryLabel: 'Music video', description: 'Bstar x Hi_Fii, filmed on location and graded in DaVinci Resolve Studio.', videoId: 'kztjddN3YKk', videoType: 'regular', tags: ['Music video'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/kztjddN3YKk/hqdefault.jpg' },
+  { id: 'sour', title: 'The Sour Truth', category: 'podcasts-series', categoryLabel: 'Interview podcast', description: 'An interview podcast with independent music artists that pushes for honest answers.', detailedNote: 'Hosted and produced by Bstar.', videoId: 'cwJEbC3WOhI', videoType: 'regular', tags: ['Podcast'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/cwJEbC3WOhI/hqdefault.jpg' },
+  { id: 'pilot', title: 'How To Survive in LA', category: 'podcasts-series', categoryLabel: 'TV pilot · in development', description: 'An original television pilot in development.', videoId: 'ZlmQNDF6uB4', videoType: 'regular', tags: ['TV pilot'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/ZlmQNDF6uB4/hqdefault.jpg' },
+  { id: 'clone', title: '"Tiny Clone" Skit', category: 'explainers-shorts', categoryLabel: 'VFX skit', description: 'A comedy sketch built on multi-pass compositing, rotoscoping and tight audio timing.', videoId: 'rvtSQ1Iz4yo', videoType: 'regular', tags: ['Compositing'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/rvtSQ1Iz4yo/hqdefault.jpg' },
+  { id: 'raw', title: 'Apple ProRes RAW Grade', category: 'color-post', categoryLabel: 'Color grading', description: '12-bit ProRes RAW graded for highlight roll-off with node-based tonal curves.', videoId: '2NrwKyWEUqs', videoType: 'regular', tags: ['Color'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/2NrwKyWEUqs/hqdefault.jpg' },
+];
+
+// The story (ages, not years: started at 15, first music video at 16)
+export const STORY = [
+  { when: 'Age 15', title: 'First camera', text: 'Started making videos in high school. It has been the one thing I never stopped doing.' },
+  { when: 'Age 16', title: 'First music video', text: 'Shot my first music video, and found out I love the whole craft: the shoot, the cut, the sound.' },
+  { when: 'Since', title: 'Filmmaker, editor, recording artist', text: 'Music videos, cyphers, podcasts, explainers, a kids\' science series and a TV pilot, plus my own music as Bstar.' },
+  { when: '2020', title: 'Intrepid Media Giant, LLC', text: 'My production company and Intrepid Cloud, the infrastructure I run for clients and family.' },
+  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school with its own toolkit, and the tools behind them.' },
+];

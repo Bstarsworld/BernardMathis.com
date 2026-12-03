@@ -54,12 +54,12 @@ export const VideoModal: React.FC<VideoModalProps> = ({
       }}
     >
       <div 
-        className="relative w-full max-w-5xl rounded-2xl bg-[#0d121f] border border-white/10 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]"
+        className="relative w-full max-w-5xl rounded-2xl bg-[#0d0d12] border border-white/10 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]"
       >
         {/* Modal Top Bar */}
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 bg-slate-900/60">
           <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+            <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono font-medium bg-gold/10 text-gold border border-gold/30">
               <Sparkles className="w-3 h-3" />
               {item.categoryLabel}
             </span>
@@ -105,7 +105,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
         </div>
 
         {/* Info & Details Footer */}
-        <div className="p-5 sm:p-6 bg-[#0a0e1a] border-t border-white/10 overflow-y-auto">
+        <div className="p-5 sm:p-6 bg-[#0a0a0e] border-t border-white/10 overflow-y-auto">
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
             <div className="flex-1 space-y-2">
               <h3 className="text-lg sm:text-xl font-display font-bold text-white tracking-wide">
@@ -115,7 +115,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
                 {item.description}
               </p>
               {item.detailedNote && (
-                <p className="text-xs text-cyan-300/90 font-mono italic bg-cyan-950/30 p-2.5 rounded-lg border border-cyan-500/20">
+                <p className="text-xs text-gold/90 font-mono italic bg-gold/5 p-2.5 rounded-lg border border-gold/20">
                   {item.detailedNote}
                 </p>
               )}
@@ -134,7 +134,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
                 {item.tags.map((t) => (
                   <span
                     key={t}
-                    className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-cyan-500/10 text-cyan-300"
+                    className="px-2 py-0.5 rounded-md text-[11px] font-mono bg-gold/10 text-gold"
                   >
                     #{t}
                   </span>
@@ -151,7 +151,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
                 onClick={() => prevItem && onSelect(prevItem)}
                 className={`flex items-center gap-1 px-3 py-2 rounded-lg text-xs font-mono border transition-all ${
                   prevItem
-                    ? 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 hover:border-cyan-500/30'
+                    ? 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 hover:border-gold/40'
                     : 'opacity-30 border-transparent text-slate-600 cursor-not-allowed'
                 }`}
               >
@@ -165,7 +165,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
                 onClick={() => nextItem && onSelect(nextItem)}
                 className={`flex items-center gap-1 px-3 py-2 rounded-lg text-xs font-mono border transition-all ${
                   nextItem
-                    ? 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 hover:border-cyan-500/30'
+                    ? 'border-white/10 bg-white/5 text-slate-200 hover:bg-white/10 hover:border-gold/40'
                     : 'opacity-30 border-transparent text-slate-600 cursor-not-allowed'
                 }`}
               >
