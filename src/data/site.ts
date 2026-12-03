@@ -203,7 +203,7 @@ export const WORK: WorkItem[] = [
 export const STORY = [
   { when: 'Age 15', title: 'First camera', text: 'Started making videos in high school. It has been the one thing I never stopped doing.' },
   { when: '2010 – 2012', title: 'First music video, first AV booth', text: 'Shot my first music video at 16, and ran the audio, video, projection, lighting and livestream for weekly services at Praise United IFMC Church.' },
-  { when: 'From 2012', title: 'The Los Angeles Film School', text: 'Studied Film Science at The Los Angeles Film School in Hollywood, California.' },
+  { when: '2012 – 2014', title: 'The Los Angeles Film School', text: 'Studied Film Science at The Los Angeles Film School in Hollywood, California.' },
   { when: '2013 – 2020', title: 'DJ & AV technician', text: 'Ran professional sound in high-volume live venues for Déjà Vu: real-time troubleshooting, consistent sound, the show never stops.' },
   { when: '2019', title: 'Incorporated Intrepid Media Giant, LLC', text: 'At the end of 2019 I made it official: my own production company, handling client relations, timelines, and on-location and studio productions delivered on budget.' },
   { when: '2021 – 2024', title: 'Virtual production at MyStudio Montrose', text: 'Green screen and virtual production with VR systems, DeckLink capture, Blackmagic Ultimatte and Unreal Engine, plus podcast production in Pro Tools.' },
