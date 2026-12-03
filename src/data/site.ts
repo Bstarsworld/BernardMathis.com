@@ -6,7 +6,7 @@ export const ME = {
   headline: 'Videographer · Editor · Video Systems Developer',
   location: 'Los Angeles Area, CA',
   company: 'Intrepid Media Giant, LLC',
-  email: 'bstarmathis4@gmail.com',
+  email: 'info@intrepidmediagiant.com',
   phone: '+1-352-434-2445',
   photo: '/photos/bernard.jpg',
   family: '/photos/family.jpg',
@@ -70,8 +70,9 @@ export const STUDIO_STATS = [
   { n: 5800, suffix: '+', label: 'brand logos it knows' },
 ];
 
-// Content 101: screenshots in /public/shots (no link out: the site only shows the apps, it never opens them)
+// Content 101: screenshots in /public/shots. The one app the site links to, because it is open for sign-ups.
 export const C101 = {
+  url: 'https://content101.app',
   shots: [
     { src: '/shots/c101-landing.jpg', t: 'The landing page' },
     { src: '/shots/c101-director-before-after.jpg', t: 'Director: the storyboard, then the finished video' },

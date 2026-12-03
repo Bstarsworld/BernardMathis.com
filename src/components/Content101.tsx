@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { GraduationCap, FlaskConical } from 'lucide-react';
+import { ArrowUpRight, GraduationCap, FlaskConical } from 'lucide-react';
 import { C101 } from '../data/site';
 import { Reveal, SectionHead, Lightbox } from './ui';
 
@@ -13,9 +13,18 @@ export const Content101: React.FC = () => {
     <section id="content101" className="relative py-28 md:py-36 overflow-hidden">
       <div className="absolute -top-40 right-[-20%] w-[70%] h-[60%] rounded-full bg-gold/10 blur-[120px] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
-        <SectionHead kicker="Built and launched"
-          title={<>A creator school with its <span className="text-gold">own pro toolkit</span>.</>}
-          text={<>Content 101 is where creators learn and make. <b className="text-white">The Lecture Hall</b> teaches, <b className="text-white">The Lab</b> does the work: AI editing that turns a talking head into a finished short, captions, shorts from long videos, upscaling, relighting, color grading, a live camera coach and a planner.</>} />
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+          <SectionHead kicker="Built and launched"
+            title={<>A creator school with its <span className="text-gold">own pro toolkit</span>.</>}
+            text={<>Content 101 is where creators learn and make. <b className="text-white">The Lecture Hall</b> teaches, <b className="text-white">The Lab</b> does the work: AI editing that turns a talking head into a finished short, captions, shorts from long videos, upscaling, relighting, color grading, a live camera coach and a planner.</>} />
+          {/* the one app the site links to: Content 101 is open for sign-ups */}
+          <Reveal className="shrink-0 mb-12 md:mb-16">
+            <motion.a whileHover={{ scale: 1.04 }} href={C101.url} target="_blank" rel="noopener"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gold text-ink font-bold hover:bg-white transition-colors shadow-[0_0_0_8px_rgba(245,200,76,0.12)]">
+              Sign up at content101.app <ArrowUpRight className="w-4 h-4" />
+            </motion.a>
+          </Reveal>
+        </div>
         {/* the two best shots large, the rest in a row of three */}
         <div className="grid grid-cols-6 gap-3 md:gap-4">
           {C101.shots.map((s, i) => (

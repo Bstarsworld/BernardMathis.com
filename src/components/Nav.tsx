@@ -1,6 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
 import { Menu, X } from 'lucide-react';
+import { ME } from '../data/site';
+
+// "Hire me" opens an email to the business inbox
+const HIRE = `mailto:${ME.email}?subject=${encodeURIComponent('Project inquiry')}`;
 
 const LINKS = [['studio', 'The Studio'], ['content101', 'Content 101'], ['previs', 'PreVis'], ['vaultos', 'VaultOS'], ['switchdeck', 'SwitchDeck'], ['ro3d', 'Ro 3D'], ['company', 'Company'], ['story', 'Story']];
 
@@ -21,13 +25,14 @@ export const Nav: React.FC = () => {
         </button>
         <div className="hidden lg:flex items-center gap-0.5">
           {LINKS.map(([id, t]) => <button key={id} onClick={() => go(id)} className="px-2.5 py-2 text-[13px] text-white/70 hover:text-white transition-colors">{t}</button>)}
-          <button onClick={() => go('contact')} className="ml-3 px-4 py-2 rounded-full bg-gold text-ink text-sm font-bold hover:bg-white transition-colors">Hire me</button>
+          <a href={HIRE} className="ml-3 px-4 py-2 rounded-full bg-gold text-ink text-sm font-bold hover:bg-white transition-colors">Hire me</a>
         </div>
         <button className="lg:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X /> : <Menu />}</button>
       </nav>
       {open && (
         <div className="lg:hidden px-4 pb-4 bg-[#07070a]/95 backdrop-blur-xl border-b border-white/5 flex flex-col">
           {[...LINKS, ['contact', 'Contact']].map(([id, t]) => <button key={id} onClick={() => go(id)} className="py-3 text-left text-white/80 border-b border-white/5">{t}</button>)}
+          <a href={HIRE} className="mt-4 py-3 rounded-full bg-gold text-ink text-center font-bold">Hire me</a>
         </div>
       )}
     </header>
