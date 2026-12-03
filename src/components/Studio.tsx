@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Film, AudioLines, Clapperboard, Box, Rocket } from 'lucide-react';
-import { LOOPS, STUDIO_STEPS, STUDIO_STATS, BUILDS } from '../data/site';
+import { LOOPS, STUDIO_STEPS, STUDIO_STATS, STUDIO_SCREENS } from '../data/site';
 import { Reveal, SectionHead, LoopVideo, CountUp, BrowserFrame, Lightbox } from './ui';
 
 const ICONS = [Film, AudioLines, Clapperboard, Box, Rocket];
 
 export const Studio: React.FC = () => {
-  const shots = BUILDS.filter((b) => b.shot).map((b) => ({ src: b.shot as string, t: b.name }));
+  const shots = STUDIO_SCREENS.map((b) => ({ src: b.shot, t: b.name }));
   const [lb, setLb] = useState<number | null>(null);
   return (
     <section id="studio" className="relative py-28 md:py-36">
@@ -69,10 +69,10 @@ export const Studio: React.FC = () => {
 
         {/* the cockpit and the switch */}
         <div className="mt-28 grid lg:grid-cols-2 gap-8">
-          {BUILDS.filter((b) => b.shot).map((b, i) => (
+          {STUDIO_SCREENS.map((b, i) => (
             <Reveal key={b.id} delay={i * 0.1}>
               <div className="h-full">
-                <BrowserFrame src={b.shot as string} alt={b.name} onClick={() => setLb(i)} />
+                <BrowserFrame src={b.shot} alt={b.name} onClick={() => setLb(i)} />
                 <div className="mt-5">
                   <div className="text-[11px] font-mono tracking-[0.25em] uppercase text-gold">{b.kicker}</div>
                   <h3 className="mt-2 font-display text-2xl font-bold text-white">{b.name}</h3>

@@ -93,8 +93,8 @@ export const C101 = {
   ],
 };
 
-// The bigger systems Bernard built
-export const BUILDS = [
+// The Studio's own screens (shown in The Studio section)
+export const STUDIO_SCREENS = [
   {
     id: 'mission',
     name: 'Mission Control',
@@ -109,29 +109,67 @@ export const BUILDS = [
     text: 'Type a niche and flip one switch. It ranks video ideas by what advertisers pay, writes the script, records an AI avatar, edits it with 3D animation and lands finished videos in a folder, back to back, until you switch it off.',
     shot: '/shots/studio-autopilot.jpg',
   },
+];
+
+export type Build = { id: string; name: string; kicker: string; text: string; points?: string[]; shots?: { src: string; t: string }[]; link?: [string, string] };
+
+// The bigger systems Bernard built (the ones with screenshots get a full feature row)
+export const BUILDS: Build[] = [
+  {
+    id: 'ro3d',
+    name: 'Ro 3D',
+    kicker: 'A private garment studio, built for my wife',
+    text: 'My wife is in fashion design school, so I built her a studio of her own. She drafts a pattern on the cutting table, sews the pieces together, watches the cloth fall on a 3D body with her measurements, turns it into an AI-rendered photograph, then prints a tech pack a sample room can actually sew from.',
+    points: ['Pattern drafting in centimetres', 'Sewing, buttons, zippers, collars', 'Live 3D drape on a mannequin', 'AI render and print-ready tech pack'],
+    shots: [{ src: '/shots/ro3d-home.jpg', t: 'Ro 3D: Draft. Drape. Dress.' }, { src: '/shots/ro3d-studio.jpg', t: 'Ro 3D: the pattern table and 3D fitting' }],
+    link: ['https://ro3d.intrepidcloud.net/', 'Visit Ro 3D'],
+  },
   {
     id: 'vaultos',
     name: 'VaultOS',
-    kicker: 'Search your footage like Google',
-    text: 'A private search engine for a whole video library: type "a laugh by the window" or a line someone said, and it jumps to the exact moment. It runs entirely on my own hardware, never touches the originals, and keeps indexing new footage as it lands.',
+    kicker: 'Search terabytes of footage like Google',
+    text: 'A private search engine for a whole video library across every drive. Type "beach" or a line someone said, and it finds the exact clips with a match score, tags what is in every shot, and keeps indexing new footage as it lands. It runs entirely on my own hardware and never touches the originals.',
+    points: ['Search by what a shot looks like', 'Closest-match scoring across drives', 'Every object in every shot, tagged', 'Live storage and device health'],
+    shots: [{ src: '/shots/vaultos-search.jpg', t: 'VaultOS: searching "beach" across every drive' }],
   },
   {
-    id: 'row3d',
-    name: 'Row 3D',
-    kicker: 'Built for my wife',
-    text: 'My wife is in fashion design school, so I built her a 3D tool for her design work: something made for one person, by someone who wanted her to have the best tools in the class.',
+    id: 'previs',
+    name: 'PreVis Studio',
+    kicker: 'Virtual production on a laptop',
+    text: 'A portable, fully offline previs and virtual-production studio for the Mac. Build a 3D set, key live green screen straight from capture cards, match the real lens and camera height, switch cameras like an ATEM with ISO recording, and hand DaVinci Resolve clean plates and edit points.',
+    points: ['3D sets with props and talent', 'Live chroma key from capture cards', 'Multiview switching and ISO record', 'Auto floor and camera calibration'],
+    shots: [
+      { src: '/shots/previs-subway.jpg', t: 'PreVis Studio: live talent keyed into a subway set' },
+      { src: '/shots/previs-multicam.jpg', t: 'PreVis Studio: four camera angles of the same set' },
+      { src: '/shots/previs-switcher.jpg', t: 'PreVis Studio: multiview switching with ISO REC' },
+      { src: '/shots/previs-world.jpg', t: 'PreVis Studio: the world view' },
+    ],
+  },
+  {
+    id: 'switchdeck',
+    name: 'SwitchDeck',
+    kicker: 'A virtual podcast switcher',
+    text: 'Record a podcast on two or three cameras and cut it live, or let Autopilot listen to the mics and cut the show itself. SwitchDeck remembers every cut, lines the camera files up by sound and hands DaVinci Resolve a finished multicam edit to fine-tune.',
+    points: ['Live switching on keys 1 to 6', 'Autopilot cuts from the microphones', 'Syncs every camera file by sound', 'Writes the edit for DaVinci Resolve'],
+    shots: [
+      { src: '/shots/switchdeck-live.jpg', t: 'SwitchDeck: switching live' },
+      { src: '/shots/switchdeck-timeline.jpg', t: 'SwitchDeck: every cut on the timeline' },
+      { src: '/shots/switchdeck-cuts.jpg', t: 'SwitchDeck: the cut log' },
+    ],
   },
   {
     id: 'cloud',
     name: 'Intrepid Cloud',
     kicker: 'A filmmaker\'s own cloud',
     text: 'Self-hosted media infrastructure I run: footage ingest with automatic proxies, private storage, client delivery at videos.intrepidcloud.net and an AI filmmaking course at course.intrepidcloud.net.',
+    link: ['https://videos.intrepidcloud.net', 'videos.intrepidcloud.net'],
   },
   {
     id: 'sign',
     name: 'Sign and Send',
     kicker: 'Paperwork, signed',
     text: 'Send releases and contracts, collect signatures in the browser and keep the signed copy. Dozens of ready templates, built into Content 101 and open-sourced on GitHub.',
+    link: ['https://github.com/Bstarsworld/sign-and-send', 'Open source on GitHub'],
   },
 ];
 
@@ -146,7 +184,6 @@ export const TOOLBOX = [
   { name: 'INTERCHANGE', kind: 'Browser app', text: 'Converts recording sessions between digital audio workstations, right in the browser.' },
   { name: 'Camera Coach', kind: 'Content 101', text: 'Points a camera at you and coaches framing, light and exposure in real time.' },
   { name: 'Relight', kind: 'Content 101', text: 'Re-lights a finished shot with new key lights and moods after it was filmed.' },
-  { name: 'Previs Studio', kind: 'Content 101', text: 'Builds 3D sets and camera views to plan a shoot before anyone arrives.' },
 ];
 
 // Filmmaking work (YouTube)
