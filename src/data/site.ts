@@ -22,8 +22,10 @@ export const ME = {
 // dark = a light logo, shown on a dark tile)
 export const CLIENTS: { name: string; logo?: string; dark?: boolean }[] = [
   { name: 'Warner Music Group', logo: '/logos/warner-music-group.png' },
+  { name: 'Vevo', logo: '/logos/vevo.png' },
   { name: 'NBA', logo: '/logos/nba.svg' },
   { name: 'BET Jams', logo: '/logos/bet.jpg' },
+  { name: 'Music Choice', logo: '/logos/music-choice.png' },
   { name: 'Cloud Microphones', logo: '/logos/cloud-microphones.png' },
   { name: 'Beeble AI', logo: '/logos/beeble.svg' },
   { name: 'LyricStudio AI' },
@@ -55,28 +57,25 @@ export const EDITS = [
 ];
 
 export const STUDIO_STEPS = [
-  { k: 'Footage or a topic', d: 'A raw talking-head take, a shoot of a real experiment, or just a niche to make videos about.' },
-  { k: 'Every word, timed', d: 'The most accurate speech model available, word by word, spelled exactly right.' },
-  { k: 'An AI storyboard', d: 'Every line gets a visual that matches what is said, then a second AI reviews it for relevance and spelling.' },
-  { k: 'Custom 3D & motion', d: 'Photographed 3D scenes rendered for that video alone, real company logos, kinetic type and sound design.' },
-  { k: 'Mastered & ready', d: 'Loudness-mastered, captioned and exported for every vertical platform, or back to back on Autopilot.' },
+  { k: 'Footage, or none', d: 'A raw take you filmed, or an AI avatar if you would rather not film at all.' },
+  { k: 'Every word heard', d: 'It hears the whole take and catches every word, spelled exactly right.' },
+  { k: 'A storyboard', d: 'Every line gets a visual that matches exactly what is being said.' },
+  { k: 'Custom 3D & motion', d: '3D animation made for that video alone, plus motion graphics and sound design.' },
+  { k: 'Finished & ready', d: 'A polished, captioned edit, ready to post anywhere.' },
 ];
 
 export const STUDIO_STATS = [
   { n: 9, suffix: '', label: '3D animation looks' },
-  { n: 2400, suffix: '+', label: 'icon subjects it can draw' },
-  { n: 5800, suffix: '+', label: 'brand logos it can find' },
-  { n: 2, suffix: '/hr', label: 'finished videos on Autopilot' },
+  { n: 2400, suffix: '+', label: 'subjects it can draw' },
+  { n: 5800, suffix: '+', label: 'brand logos it knows' },
 ];
 
-// Content 101: screenshots in /public/shots
+// Content 101: screenshots in /public/shots (no link out: the site only shows the apps, it never opens them)
 export const C101 = {
-  url: 'https://content101.app',
   shots: [
     { src: '/shots/c101-landing.jpg', t: 'The landing page' },
     { src: '/shots/c101-director-before-after.jpg', t: 'Director: the storyboard, then the finished video' },
     { src: '/shots/c101-portal.jpg', t: 'The Student Portal' },
-    { src: '/shots/c101-director-storyboard.jpg', t: 'Director: the storyboard you approve' },
     { src: '/shots/c101-relight.jpg', t: 'Relight' },
     { src: '/shots/c101-coach.jpg', t: 'Camera Coach' },
   ],
@@ -92,15 +91,16 @@ export const STUDIO_SCREENS = [
     shot: '/shots/studio-mission.jpg',
   },
   {
-    id: 'autopilot',
-    name: 'Money Printer AI · Autopilot',
-    kicker: 'Hands-free video production',
-    text: 'Type a niche and flip one switch. It ranks video ideas by what advertisers pay, writes the script, records an AI avatar, edits it with 3D animation and lands finished videos in a folder, back to back, until you switch it off.',
-    shot: '/shots/studio-autopilot.jpg',
+    id: 'moneyprinter',
+    name: 'Money Printer AI',
+    kicker: 'Videos without a camera',
+    text: 'Make videos with AI: your AI avatar presents a script generated for you, and out comes a finished, polished edit. Nothing to film and nothing to edit. You do not have to do a thing.',
+    shot: '/shots/studio-money-printer.jpg',
   },
 ];
 
-export type Build = { id: string; name: string; kicker: string; text: string; points?: string[]; shots?: { src: string; t: string }[]; link?: [string, string] };
+// no links: visitors read about each app and see the pictures, they never open the apps themselves
+export type Build = { id: string; name: string; kicker: string; text: string; points?: string[]; shots?: { src: string; t: string }[] };
 
 // The bigger systems Bernard built (the ones with screenshots get a full feature row)
 export const BUILDS: Build[] = [
@@ -111,7 +111,6 @@ export const BUILDS: Build[] = [
     text: 'My wife is in fashion design school, so I built her a studio of her own. She drafts a pattern on the cutting table, sews the pieces together, watches the cloth fall on a 3D body with her measurements, turns it into an AI-rendered photograph, then prints a tech pack a sample room can actually sew from.',
     points: ['Pattern drafting in centimetres', 'Sewing, buttons, zippers, collars', 'Live 3D drape on a mannequin', 'AI render and print-ready tech pack'],
     shots: [{ src: '/shots/ro3d-home.jpg', t: 'Ro 3D: Draft. Drape. Dress.' }, { src: '/shots/ro3d-studio.jpg', t: 'Ro 3D: the pattern table and 3D fitting' }],
-    link: ['https://ro3d.intrepidcloud.net/', 'Visit Ro 3D'],
   },
   {
     id: 'vaultos',
@@ -140,8 +139,8 @@ export const BUILDS: Build[] = [
     id: 'switchdeck',
     name: 'SwitchDeck',
     kicker: 'A virtual podcast switcher',
-    text: 'Record a podcast on two or three cameras and cut it live, or let Autopilot listen to the mics and cut the show itself. SwitchDeck remembers every cut, lines the camera files up by sound and hands DaVinci Resolve a finished multicam edit to fine-tune.',
-    points: ['Live switching on keys 1 to 6', 'Autopilot cuts from the microphones', 'Syncs every camera file by sound', 'Writes the edit for DaVinci Resolve'],
+    text: 'Record a podcast on two or three cameras and cut it live, or let Autopilot cut the show for you. SwitchDeck remembers every cut, syncs every camera file and hands DaVinci Resolve a finished multicam edit to fine-tune.',
+    points: ['Live switching on keys 1 to 6', 'Autopilot cuts the show for you', 'Syncs every camera file automatically', 'Writes the edit for DaVinci Resolve'],
     shots: [
       { src: '/shots/switchdeck-live.jpg', t: 'SwitchDeck: switching live' },
       { src: '/shots/switchdeck-timeline.jpg', t: 'SwitchDeck: every cut on the timeline' },
@@ -152,15 +151,13 @@ export const BUILDS: Build[] = [
     id: 'cloud',
     name: 'Intrepid Cloud',
     kicker: 'A filmmaker\'s own cloud',
-    text: 'Self-hosted media infrastructure I run: footage ingest with automatic proxies, private storage, client delivery at videos.intrepidcloud.net and an AI filmmaking course at course.intrepidcloud.net.',
-    link: ['https://videos.intrepidcloud.net', 'videos.intrepidcloud.net'],
+    text: 'Self-hosted media infrastructure I run: footage ingest with automatic proxies, private storage, client delivery and an AI filmmaking course.',
   },
   {
     id: 'sign',
     name: 'Sign and Send',
     kicker: 'Paperwork, signed',
-    text: 'Send releases and contracts, collect signatures in the browser and keep the signed copy. Dozens of ready templates, built into Content 101 and open-sourced on GitHub.',
-    link: ['https://github.com/Bstarsworld/sign-and-send', 'Open source on GitHub'],
+    text: 'Send releases and contracts, collect signatures in the browser and keep the signed copy. Dozens of ready templates, built into Content 101.',
   },
 ];
 
@@ -171,6 +168,15 @@ export const COMPANY = {
   text: [
     'At the end of 2019 I made it official and incorporated my own production company, Intrepid Media Giant, LLC.',
     'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, the Studio and Content 101, and Intrepid Cloud, the infrastructure that delivers it all.',
+  ],
+  bts: [
+    { src: '/photos/bts-pressers-stage.jpg', t: 'The Pressers Draft shoot on the green screen stage' },
+    { src: '/photos/bts-vp-stage.jpg', t: 'A virtual production stage: green screen cyc, lighting grid and the live feed' },
+    { src: '/photos/bts-multiview.jpg', t: 'Multiview switching with ISO recording' },
+    { src: '/photos/bts-namm.jpg', t: 'Working the NAMM Show' },
+    { src: '/photos/bts-interview.jpg', t: 'An interview shoot on location' },
+    { src: '/photos/bts-monitor.jpg', t: 'The keyed shot, live on the monitor' },
+    { src: '/photos/bts-edit-suite.jpg', t: 'In the edit suite' },
   ],
   points: ['Music videos & cyphers', 'Podcasts & interviews', 'Brand endorsements', 'Virtual production', 'AI video systems', 'Client delivery & cloud'],
 };
@@ -190,7 +196,7 @@ export const TOOLBOX = [
 
 // Filmmaking work (YouTube)
 export const WORK: WorkItem[] = [
-  { id: 'violet', title: 'Science with Violet', category: 'podcasts-series', categoryLabel: 'Kids science series', description: 'A kids\' science series with my daughter Violet: real experiments, really learned, then polished with the Studio.', detailedNote: 'Created, filmed and produced by Bernard Mathis.', videoId: '26jqBzR2NXs', videoType: 'regular', tags: ['Series', 'Education'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/26jqBzR2NXs/hqdefault.jpg', featured: true },
+  { id: 'greenscreen', title: 'Green Screen Production Tutorial', category: 'explainers-shorts', categoryLabel: 'Tutorial · Content 101', description: 'Watch a plain green screen turn into a news studio: lighting the screen, pulling a clean key and building the set around it.', detailedNote: 'Content 101, Episode 2.', videoId: '26jqBzR2NXs', videoType: 'regular', tags: ['Green screen', 'Tutorial'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/26jqBzR2NXs/hqdefault.jpg', featured: true },
   { id: 'cypher', title: 'The Presser\'s Rookie Class Cypher', category: 'music-videos', categoryLabel: 'Music video · Cypher', description: 'A cypher with independent artists: stylized lighting and multi-angle performance coverage.', videoId: 'lwpFjt9YLD8', videoType: 'regular', tags: ['Cypher', 'Performance'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/lwpFjt9YLD8/hqdefault.jpg', featured: true },
   { id: 'childish', title: 'Childish — Music Video', category: 'music-videos', categoryLabel: 'Music video', description: 'Bstar x Hi_Fii, filmed on location and graded in DaVinci Resolve Studio.', videoId: 'kztjddN3YKk', videoType: 'regular', tags: ['Music video'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/kztjddN3YKk/hqdefault.jpg' },
   { id: 'sour', title: 'The Sour Truth', category: 'podcasts-series', categoryLabel: 'Interview podcast', description: 'An interview podcast with independent music artists that pushes for honest answers.', detailedNote: 'Hosted and produced by Bstar.', videoId: 'cwJEbC3WOhI', videoType: 'regular', tags: ['Podcast'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/cwJEbC3WOhI/hqdefault.jpg' },

@@ -14,7 +14,7 @@ export const Studio: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <SectionHead kicker="Flagship build · The Studio"
           title={<>I built an AI studio that <span className="text-gold">edits like a pro team</span>.</>}
-          text="Drop in a raw take, or just name a topic. My system transcribes every word, storyboards the whole video, renders custom 3D animation for that video alone, adds real company logos, motion graphics and sound, and hands back a finished, mastered edit. It runs on one GPU in a closet, around the clock." />
+          text="Drop in a raw take, or skip the camera and let an AI avatar present it. My system hands back a finished, polished edit: custom 3D animation made for that video alone, motion graphics, captions and sound, with no editor in the loop." />
 
         {/* the pipeline: five stages, a light running through them */}
         <div className="relative">
@@ -37,7 +37,7 @@ export const Studio: React.FC = () => {
         </div>
 
         {/* numbers */}
-        <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="mt-14 grid sm:grid-cols-3 gap-4">
           {STUDIO_STATS.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.08}>
               <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.05] to-transparent p-6">
@@ -51,7 +51,7 @@ export const Studio: React.FC = () => {
         {/* the 3D looks, playing */}
         <div className="mt-28">
           <SectionHead kicker="Custom 3D, rendered per video" title={<>Every cutaway is a <span className="text-gold">real 3D scene</span>.</>}
-            text="No stock footage: the system builds a photographed 3D shot from what the speaker actually says, with real depth of field, motion blur and soft shadows. Here are the looks it picks from." />
+            text="Every cutaway is built in 3D from what the speaker actually says, made for that video alone. Here are the looks it picks from." />
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
             {LOOPS.map((l, i) => (
               <Reveal key={l.id} delay={(i % 3) * 0.08}>
@@ -67,7 +67,7 @@ export const Studio: React.FC = () => {
           </div>
         </div>
 
-        {/* the cockpit and the switch */}
+        {/* Mission Control and Money Printer AI */}
         <div className="mt-28 grid lg:grid-cols-2 gap-8">
           {STUDIO_SCREENS.map((b, i) => (
             <Reveal key={b.id} delay={i * 0.1}>

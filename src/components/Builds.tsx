@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Cloud, PenLine, Aperture, Mic2, LayoutGrid, Timer, Gauge, Bot, ArrowLeftRight, Camera, Sun, Boxes, ArrowUpRight, Heart, Check } from 'lucide-react';
+import { Cloud, PenLine, Aperture, Mic2, LayoutGrid, Timer, Gauge, Bot, ArrowLeftRight, Camera, Sun, Boxes, Heart, Check } from 'lucide-react';
 import { BUILDS, TOOLBOX, type Build } from '../data/site';
 import { Reveal, BrowserFrame, Lightbox } from './ui';
 
@@ -45,11 +45,6 @@ export const ProductSection: React.FC<{ id: string; n: number; flip?: boolean }>
                 {b.points.map((p) => <li key={p} className="flex gap-2 text-sm text-white/80"><Check className="w-4 h-4 text-gold shrink-0 mt-0.5" />{p}</li>)}
               </ul>
             )}
-            {b.link && (
-              <a href={b.link[0]} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-ink font-bold hover:bg-gold transition-colors">
-                {b.link[1]} <ArrowUpRight className="w-4 h-4" />
-              </a>
-            )}
           </Reveal>
         </div>
       </div>
@@ -79,7 +74,6 @@ export const MoreBuilds: React.FC = () => {
                   <div className="mt-5 text-[11px] font-mono tracking-[0.25em] uppercase text-gold">{b.kicker}</div>
                   <h3 className="mt-1.5 font-display text-2xl font-bold text-white">{b.name}</h3>
                   <p className="mt-2 text-white/60 leading-relaxed">{b.text}</p>
-                  {b.link && <a href={b.link[0]} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-1.5 text-sm text-gold hover:text-white">{b.link[1]} <ArrowUpRight className="w-4 h-4" /></a>}
                 </motion.div>
               </Reveal>
             );

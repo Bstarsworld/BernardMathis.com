@@ -9,7 +9,7 @@ export const Work: React.FC<{ onPlay: (w: WorkItem) => void }> = ({ onPlay }) =>
   <section id="work" className="relative py-28 md:py-36 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
     <div className="max-w-7xl mx-auto px-4 md:px-8">
       <SectionHead kicker="Behind the camera" title={<>Seventeen years of <span className="text-gold">shooting and cutting</span>.</>}
-        text="Before I built editing systems, I was the editing system. Music videos, cyphers, podcasts, a kids' science series and a TV pilot: shot, cut and graded by me." />
+        text="Before I built editing systems, I was the editing system. Music videos, cyphers, podcasts, tutorials, endorsements and a TV pilot: shot, cut and graded by me." />
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
         {WORK.map((w, i) => (
           <Reveal key={w.id} delay={(i % 4) * 0.08} className={i === 0 ? 'sm:col-span-2' : ''}>

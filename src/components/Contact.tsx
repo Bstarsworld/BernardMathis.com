@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Mail, Phone, Linkedin, Instagram, Github, Film, ArrowUpRight } from 'lucide-react';
+import { Mail, Phone, Linkedin, Instagram, Github, Film } from 'lucide-react';
 import { ME } from '../data/site';
 import { Reveal } from './ui';
 
@@ -32,7 +32,7 @@ export const Contact: React.FC = () => (
     </div>
     <footer className="relative mt-20 border-t border-white/5 pt-8 max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row gap-3 justify-between text-xs font-mono text-white/40">
       <span>© {new Date().getFullYear()} {ME.name} · {ME.company}</span>
-      <a href="https://intrepidcloud.net" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-gold">Intrepid Cloud <ArrowUpRight className="w-3 h-3" /></a>
+      <span>Los Angeles Area, CA</span>
     </footer>
   </section>
 );
