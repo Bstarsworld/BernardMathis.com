@@ -8,7 +8,8 @@ export const ME = {
   company: 'Intrepid Media Giant, LLC',
   email: 'bstarmathis4@gmail.com',
   phone: '+1-352-434-2445',
-  photo: 'https://assets.zyrosite.com/BOJNKSHI76bv9ceB/img_4249-XxR1T3dNtGWam1Pz.jpg',
+  photo: '/photos/bernard.jpg',
+  family: '/photos/family.jpg',
   socials: {
     linkedin: 'https://www.linkedin.com/in/bstarsworld/',
     imdb: 'https://www.imdb.com/name/nm13919806/',
@@ -73,23 +74,11 @@ export const C101 = {
   url: 'https://content101.app',
   shots: [
     { src: '/shots/c101-landing.jpg', t: 'The landing page' },
-    { src: '/shots/c101-portal.jpg', t: 'Student Portal' },
+    { src: '/shots/c101-director-before-after.jpg', t: 'Director: the storyboard, then the finished video' },
+    { src: '/shots/c101-portal.jpg', t: 'The Student Portal' },
     { src: '/shots/c101-director-storyboard.jpg', t: 'Director: the storyboard you approve' },
-    { src: '/shots/c101-director-before-after.jpg', t: 'Director: before and after' },
-    { src: '/shots/c101-director-finished.jpg', t: 'Director: a finished frame' },
-    { src: '/shots/c101-captions.jpg', t: 'Captions' },
-    { src: '/shots/c101-shorts.jpg', t: 'Shorts editor' },
     { src: '/shots/c101-relight.jpg', t: 'Relight' },
-    { src: '/shots/c101-color.jpg', t: 'Color Grader' },
     { src: '/shots/c101-coach.jpg', t: 'Camera Coach' },
-    { src: '/shots/c101-upscale.jpg', t: 'Upscale' },
-    { src: '/shots/c101-first-cut.jpg', t: 'First Cut' },
-    { src: '/shots/c101-planner.jpg', t: 'Planner' },
-    { src: '/shots/c101-quad.jpg', t: 'The Quad' },
-    { src: '/shots/previs-set.jpg', t: 'Previs Studio: a 3D set' },
-    { src: '/shots/previs-multiview.jpg', t: 'Previs Studio: multi-camera view' },
-    { src: '/shots/previs-stage.jpg', t: 'Previs Studio: the stage' },
-    { src: '/shots/previs-glass.jpg', t: 'Previs Studio: through the glass' },
   ],
 };
 
@@ -143,6 +132,8 @@ export const BUILDS: Build[] = [
       { src: '/shots/previs-multicam.jpg', t: 'PreVis Studio: four camera angles of the same set' },
       { src: '/shots/previs-switcher.jpg', t: 'PreVis Studio: multiview switching with ISO REC' },
       { src: '/shots/previs-world.jpg', t: 'PreVis Studio: the world view' },
+      { src: '/shots/previs-set.jpg', t: 'PreVis Studio: a 3D set, ready for talent' },
+      { src: '/shots/previs-glass.jpg', t: 'PreVis Studio: shooting through the glass' },
     ],
   },
   {
@@ -173,6 +164,17 @@ export const BUILDS: Build[] = [
   },
 ];
 
+// Intrepid Media Giant, LLC and its mascot, Intrepid Bot
+export const COMPANY = {
+  name: 'Intrepid Media Giant, LLC',
+  since: 'Incorporated at the end of 2019',
+  text: [
+    'At the end of 2019 I made it official and incorporated my own production company, Intrepid Media Giant, LLC.',
+    'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, the Studio and Content 101, and Intrepid Cloud, the infrastructure that delivers it all.',
+  ],
+  points: ['Music videos & cyphers', 'Podcasts & interviews', 'Brand endorsements', 'Virtual production', 'AI video systems', 'Client delivery & cloud'],
+};
+
 // Smaller tools and plugins (no internals, just what they do)
 export const TOOLBOX = [
   { name: 'LensLook', kind: 'DaVinci Resolve plugin', text: 'Vintage lens character: halation, bloom, glare, vignette and chromatic aberration, with 8 presets.' },
@@ -194,14 +196,21 @@ export const WORK: WorkItem[] = [
   { id: 'sour', title: 'The Sour Truth', category: 'podcasts-series', categoryLabel: 'Interview podcast', description: 'An interview podcast with independent music artists that pushes for honest answers.', detailedNote: 'Hosted and produced by Bstar.', videoId: 'cwJEbC3WOhI', videoType: 'regular', tags: ['Podcast'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/cwJEbC3WOhI/hqdefault.jpg' },
   { id: 'pilot', title: 'How To Survive in LA', category: 'podcasts-series', categoryLabel: 'TV pilot · in development', description: 'An original television pilot in development.', videoId: 'ZlmQNDF6uB4', videoType: 'regular', tags: ['TV pilot'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/ZlmQNDF6uB4/hqdefault.jpg' },
   { id: 'clone', title: '"Tiny Clone" Skit', category: 'explainers-shorts', categoryLabel: 'VFX skit', description: 'A comedy sketch built on multi-pass compositing, rotoscoping and tight audio timing.', videoId: 'rvtSQ1Iz4yo', videoType: 'regular', tags: ['Compositing'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/rvtSQ1Iz4yo/hqdefault.jpg' },
-  { id: 'raw', title: 'Apple ProRes RAW Grade', category: 'color-post', categoryLabel: 'Color grading', description: '12-bit ProRes RAW graded for highlight roll-off with node-based tonal curves.', videoId: '2NrwKyWEUqs', videoType: 'regular', tags: ['Color'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/2NrwKyWEUqs/hqdefault.jpg' },
+  { id: 'beeble', title: 'Beeble AI — Video Endorsement', category: 'explainers-shorts', categoryLabel: 'Video endorsement', description: 'An endorsement I produced for Beeble AI, showing their AI video relighting tool in a real edit.', detailedNote: 'Produced by Intrepid Media Giant for Beeble AI.', videoId: '2NrwKyWEUqs', videoType: 'regular', tags: ['Endorsement', 'AI'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/2NrwKyWEUqs/hqdefault.jpg' },
 ];
 
-// The story (ages, not years: started at 15, first music video at 16)
+// The story so far (from Bernard's resume; nothing about his current employer)
 export const STORY = [
   { when: 'Age 15', title: 'First camera', text: 'Started making videos in high school. It has been the one thing I never stopped doing.' },
-  { when: 'Age 16', title: 'First music video', text: 'Shot my first music video, and found out I love the whole craft: the shoot, the cut, the sound.' },
-  { when: 'Since', title: 'Filmmaker, editor, recording artist', text: 'Music videos, cyphers, podcasts, explainers, a kids\' science series and a TV pilot, plus my own music as Bstar.' },
-  { when: '2020', title: 'Intrepid Media Giant, LLC', text: 'My production company and Intrepid Cloud, the infrastructure I run for clients and family.' },
-  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school with its own toolkit, and the tools behind them.' },
+  { when: '2010 – 2012', title: 'First music video, first AV booth', text: 'Shot my first music video at 16, and ran the audio, video, projection, lighting and livestream for weekly services at Praise United IFMC Church.' },
+  { when: 'From 2012', title: 'The Los Angeles Film School', text: 'Studied Film Science at The Los Angeles Film School in Hollywood, California.' },
+  { when: '2013 – 2020', title: 'DJ & AV technician', text: 'Ran professional sound in high-volume live venues for Déjà Vu: real-time troubleshooting, consistent sound, the show never stops.' },
+  { when: '2019', title: 'Incorporated Intrepid Media Giant, LLC', text: 'At the end of 2019 I made it official: my own production company, handling client relations, timelines, and on-location and studio productions delivered on budget.' },
+  { when: '2021 – 2024', title: 'Virtual production at MyStudio Montrose', text: 'Green screen and virtual production with VR systems, DeckLink capture, Blackmagic Ultimatte and Unreal Engine, plus podcast production in Pro Tools.' },
+  { when: '2021 – now', title: 'Head of Production, Living Your Life Without Limits', text: 'Full media operations: recording, editing, publishing and distributing podcasts and community outreach across every platform.' },
+  { when: '2024 – now', title: 'Head of Production, Pressers', text: 'Filming and technical production for recorded radio performances: cameras, lighting, audio capture and post, delivered broadcast-ready.' },
+  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school with its own toolkit, a garment studio, a virtual production suite and the tools behind them.' },
 ];
+
+// Community and training
+export const AFFILIATIONS = ['Blackmagic Collective · 6 years', 'Blackmagic Film Festival volunteer', 'NAMM Show volunteer since 2022', 'Adobe Live community member', 'PA Bootcamp 2024'];

@@ -24,7 +24,7 @@ export const Hero: React.FC = () => {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.03] text-xs font-mono text-white/70">
             <span className="w-2 h-2 rounded-full bg-red-500 rec" /> REC · making videos since age 15
           </motion.div>
-          <h1 className="mt-6 font-display font-extrabold tracking-tight leading-[0.88] text-[14.5vw] sm:text-[11vw] lg:text-[8.2rem] text-white">
+          <h1 className="mt-6 font-display font-extrabold tracking-tight leading-[0.88] text-[14.5vw] sm:text-[11vw] lg:text-[5.6rem] xl:text-[6.3rem] text-white">
             {['Bernard', 'Mathis'].map((w, i) => (
               <span key={w} className="block overflow-hidden"><motion.span className={`block ${i === 1 ? 'text-shine' : ''}`} variants={word} initial="hidden" animate="show" custom={i}>{w}</motion.span></span>
             ))}
@@ -45,16 +45,24 @@ export const Hero: React.FC = () => {
           </motion.div>
         </motion.div>
 
-        {/* three phones: a finished edit and two 3D shots, drifting at different speeds */}
-        <div className="relative h-[560px] md:h-[700px] hidden sm:block">
-          <motion.div style={{ y: y2 }} initial={{ opacity: 0, y: 60, rotate: -8 }} animate={{ opacity: 1, rotate: -8 }} transition={{ delay: 0.3, duration: 1.1 }} className="absolute -left-4 top-32 w-[42%]">
+        {/* Bernard himself, with two phones of his 3D work drifting at different speeds around him */}
+        <div className="relative order-first lg:order-none px-[6%] sm:px-[12%] lg:px-[10%] py-4">
+          <motion.div style={{ y: y1 }} initial={{ opacity: 0, y: 40, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.1, duration: 1.2, ease: [0.16, 1, 0.3, 1] as const }} className="relative">
+            <div className="relative aspect-[4/5] rounded-[2.2rem] overflow-hidden ring-1 ring-white/10 shadow-[0_50px_120px_-30px_rgba(0,0,0,0.9)]">
+              <img src={ME.photo} alt={`${ME.name}, videographer and video systems developer`} className="w-full h-full object-cover object-[50%_30%]" fetchPriority="high" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
+              <div className="absolute bottom-0 inset-x-0 p-5 md:p-6">
+                <div className="font-display text-xl md:text-2xl font-bold text-white">{ME.name}</div>
+                <div className="text-xs md:text-sm font-mono text-gold">{ME.alias} · {ME.location}</div>
+              </div>
+            </div>
+          </motion.div>
+          {/* two phones of his 3D work at the edges, drifting at their own speeds */}
+          <motion.div style={{ y: y2 }} initial={{ opacity: 0, y: 60, rotate: -9 }} animate={{ opacity: 1, rotate: -9 }} transition={{ delay: 0.45, duration: 1.1 }} className="hidden sm:block absolute -left-[4%] top-[16%] w-[26%] z-10">
             <Phone><LoopVideo src="/media/3d-butterfly.mp4" poster="/media/3d-butterfly.jpg" className="w-full h-full object-cover" /></Phone>
           </motion.div>
-          <motion.div style={{ y: y1 }} initial={{ opacity: 0, y: 80 }} animate={{ opacity: 1 }} transition={{ delay: 0.15, duration: 1.1 }} className="absolute left-[24%] top-12 w-[52%] z-10">
+          <motion.div style={{ y: y3 }} initial={{ opacity: 0, y: 60, rotate: 9 }} animate={{ opacity: 1, rotate: 9 }} transition={{ delay: 0.6, duration: 1.1 }} className="hidden sm:block absolute -right-[4%] top-[46%] w-[26%] z-10">
             <Phone><LoopVideo src="/media/edit-bernard-3dstudio.mp4" poster="/media/edit-bernard-3dstudio.jpg" className="w-full h-full object-cover" /></Phone>
-          </motion.div>
-          <motion.div style={{ y: y3 }} initial={{ opacity: 0, y: 60, rotate: 8 }} animate={{ opacity: 1, rotate: 8 }} transition={{ delay: 0.45, duration: 1.1 }} className="absolute -right-4 top-44 w-[42%]">
-            <Phone><LoopVideo src="/media/3d-gallery.mp4" poster="/media/3d-gallery.jpg" className="w-full h-full object-cover" /></Phone>
           </motion.div>
         </div>
       </div>

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
 import { Menu, X } from 'lucide-react';
 
-const LINKS = [['studio', 'The Studio'], ['edits', 'Edits'], ['content101', 'Content 101'], ['builds', 'Builds'], ['work', 'Films'], ['story', 'Story']];
+const LINKS = [['studio', 'The Studio'], ['content101', 'Content 101'], ['previs', 'PreVis'], ['vaultos', 'VaultOS'], ['switchdeck', 'SwitchDeck'], ['ro3d', 'Ro 3D'], ['company', 'Company'], ['story', 'Story']];
 
 export const Nav: React.FC = () => {
   const { scrollYProgress } = useScroll();
@@ -19,14 +19,14 @@ export const Nav: React.FC = () => {
           <span className="grid place-items-center w-9 h-9 rounded-lg bg-gold text-ink font-display font-extrabold text-sm group-hover:rotate-6 transition-transform">B★</span>
           <span className="font-display font-bold tracking-[0.2em] text-white text-sm">BSTAR</span>
         </button>
-        <div className="hidden md:flex items-center gap-1">
-          {LINKS.map(([id, t]) => <button key={id} onClick={() => go(id)} className="px-3 py-2 text-sm text-white/70 hover:text-white transition-colors">{t}</button>)}
+        <div className="hidden lg:flex items-center gap-0.5">
+          {LINKS.map(([id, t]) => <button key={id} onClick={() => go(id)} className="px-2.5 py-2 text-[13px] text-white/70 hover:text-white transition-colors">{t}</button>)}
           <button onClick={() => go('contact')} className="ml-3 px-4 py-2 rounded-full bg-gold text-ink text-sm font-bold hover:bg-white transition-colors">Hire me</button>
         </div>
-        <button className="md:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X /> : <Menu />}</button>
+        <button className="lg:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X /> : <Menu />}</button>
       </nav>
       {open && (
-        <div className="md:hidden px-4 pb-4 bg-[#07070a]/95 backdrop-blur-xl border-b border-white/5 flex flex-col">
+        <div className="lg:hidden px-4 pb-4 bg-[#07070a]/95 backdrop-blur-xl border-b border-white/5 flex flex-col">
           {[...LINKS, ['contact', 'Contact']].map(([id, t]) => <button key={id} onClick={() => go(id)} className="py-3 text-left text-white/80 border-b border-white/5">{t}</button>)}
         </div>
       )}

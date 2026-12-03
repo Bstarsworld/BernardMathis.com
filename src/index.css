@@ -48,8 +48,12 @@ html { background: #07070a; }
 @keyframes flow { from { background-position: -30% 0 } to { background-position: 130% 0 } }
 
 .rec { animation: rec 1.4s ease-in-out infinite; }
+
+/* the walking bot's step: a bob and a little sway */
+.bot-walk { animation: botwalk 0.42s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes botwalk { 0%, 100% { transform: translateY(0) rotate(-2.5deg) } 50% { transform: translateY(-5px) rotate(2.5deg) } }
 @keyframes rec { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
 
 @media (prefers-reduced-motion: reduce) {
-  .grain::after, .aurora, .marquee-track, .text-shine, .flow-line, .rec { animation: none !important; }
+  .grain::after, .aurora, .marquee-track, .text-shine, .flow-line, .rec, .bot-walk { animation: none !important; }
 }
