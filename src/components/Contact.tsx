@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Mail, Phone, Linkedin, Instagram, Github, Film } from 'lucide-react';
+import { Mail, Linkedin, Instagram, Github, Film } from 'lucide-react';
 import { ME } from '../data/site';
 import { Reveal } from './ui';
 
@@ -17,7 +17,6 @@ export const Contact: React.FC = () => (
         <Reveal delay={0.24}>
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <motion.a whileHover={{ scale: 1.04 }} href={`mailto:${ME.email}`} className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-gold text-ink font-bold"><Mail className="w-5 h-5" /> {ME.email}</motion.a>
-            <motion.a whileHover={{ scale: 1.04 }} href={`tel:${ME.phone.replace(/[^+\d]/g, '')}`} className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-white/15 text-white hover:bg-white/5"><Phone className="w-5 h-5" /> {ME.phone}</motion.a>
           </div>
         </Reveal>
         <Reveal delay={0.3}>

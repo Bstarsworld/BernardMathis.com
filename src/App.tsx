@@ -12,7 +12,7 @@ import { Clients } from './components/Clients';
 import { Studio } from './components/Studio';
 import { Edits } from './components/Edits';
 import { Content101 } from './components/Content101';
-import { ProductSection, MoreBuilds } from './components/Builds';
+import { ProductSection } from './components/Builds';
 import { Work } from './components/Work';
 import { Company } from './components/Company';
 import { Story } from './components/Story';
@@ -35,7 +35,6 @@ export default function App() {
         <ProductSection id="vaultos" n={2} flip />
         <ProductSection id="switchdeck" n={3} />
         <ProductSection id="ro3d" n={4} flip />
-        <MoreBuilds />
         <Work onPlay={setActive} />
         <Company />
         <Story />

@@ -7,7 +7,6 @@ export const ME = {
   location: 'Los Angeles Area, CA',
   company: 'Intrepid Media Giant, LLC',
   email: 'info@intrepidmediagiant.com',
-  phone: '+1-352-434-2445',
   photo: '/photos/bernard.jpg',
   family: '/photos/family.jpg',
   socials: {
@@ -184,19 +183,6 @@ export const COMPANY = {
   ],
   points: ['Music videos & cyphers', 'Podcasts & interviews', 'Brand endorsements', 'Virtual production', 'AI video systems', 'Client delivery & cloud'],
 };
-
-// Smaller tools and plugins (no internals, just what they do)
-export const TOOLBOX = [
-  { name: 'LensLook', kind: 'DaVinci Resolve plugin', text: 'Vintage lens character: halation, bloom, glare, vignette and chromatic aberration, with 8 presets.' },
-  { name: 'AutoPod Pro', kind: 'Resolve tool', text: 'A free multicam podcast auto-editor that cuts to whoever is talking.' },
-  { name: 'SafeZonesPro', kind: 'Framing overlays', text: 'Exact safe zones for TikTok, Reels, Shorts and LinkedIn so nothing hides under the UI.' },
-  { name: 'TimeshiftPro', kind: 'Look effect', text: 'A shutter-desync look for stylized motion cadence.' },
-  { name: 'FC_GH6', kind: 'Exposure LUT', text: 'A false-color LUT for the Lumix GH6, checked against the manual: 18% gray at 42 IRE.' },
-  { name: 'Vega', kind: 'Local AI assistant', text: 'An AI editing assistant that works alongside DaVinci Resolve, offline and private.' },
-  { name: 'INTERCHANGE', kind: 'Browser app', text: 'Converts recording sessions between digital audio workstations, right in the browser.' },
-  { name: 'Camera Coach', kind: 'Content 101', text: 'Points a camera at you and coaches framing, light and exposure in real time.' },
-  { name: 'Relight', kind: 'Content 101', text: 'Re-lights a finished shot with new key lights and moods after it was filmed.' },
-];
 
 // Filmmaking work (YouTube)
 export const WORK: WorkItem[] = [
