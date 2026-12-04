@@ -22,6 +22,15 @@ export const Story: React.FC = () => {
               </figcaption>
             </figure>
           </Reveal>
+          <Reveal delay={0.05}>
+            <figure className="relative mt-6 rounded-3xl overflow-hidden border border-white/10 max-w-lg aspect-video bg-black shadow-[0_40px_90px_-30px_rgba(0,0,0,0.9)]">
+              <video src="/media/then-now.mp4" poster="/media/then-now.jpg" className="w-full h-full object-cover block"
+                autoPlay muted loop playsInline preload="metadata" aria-label={`${ME.name} at 15 in his first music video, then today`} />
+              <figcaption className="absolute top-3 right-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/55 backdrop-blur text-xs font-mono text-white/90">
+                Age 15 <span className="text-gold">→</span> now
+              </figcaption>
+            </figure>
+          </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-lg text-white/65 leading-relaxed">
               I've been making videos since I was 15 and shot my first music video at 16. Since then: more than ten years of AV, live sound, livestreaming,
