@@ -54,6 +54,8 @@ export const EDITS = [
   { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'A diorama visit and a voxel house that builds itself over "prevent, protect, preserve."' },
   { id: 'edit-bernard-liquidglass', title: 'One Twenty Property Care', style: 'Liquid Glass', note: 'Frosted-glass cards, kinetic titles and the same 3D cutaways in a calmer look.' },
   { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system: a museum of the steps.' },
+  { id: 'edit-claude-kinetic', title: 'Edit Videos With Claude', style: 'Kinetic Typography · AI avatar', note: 'The words become the picture: huge type that slams, whips, types itself and counts up on the beat, with the presenter cutting in for the big lines.' },
+  { id: 'edit-claude-kinetic-headless', title: 'Edit Videos With Claude', style: 'Kinetic Typography · Voice only', note: 'No presenter on screen at all. Just the voice, every phrase acted out in moving type, icons and light, in any brand colours.' },
 ];
 
 export const STUDIO_STEPS = [

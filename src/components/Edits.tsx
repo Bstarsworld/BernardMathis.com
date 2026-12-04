@@ -37,9 +37,9 @@ export const Edits: React.FC = () => (
     <div className="max-w-7xl mx-auto px-4 md:px-8">
       <SectionHead kicker="Finished edits" center title={<>Raw take in. <span className="text-gold">This</span> out.</>}
         text="Real videos my system edited end to end: every caption, cut, 3D shot, logo and sound. Tap one to watch it with sound." />
-      <div className="grid sm:grid-cols-3 gap-10 md:gap-14 max-w-5xl mx-auto">
+      <div className="flex flex-wrap justify-center gap-10 md:gap-14 max-w-5xl mx-auto">
         {EDITS.map((e, i) => (
-          <Reveal key={e.id} delay={i * 0.12}>
+          <Reveal key={e.id} delay={(i % 3) * 0.12} className="w-full sm:w-[calc((100%-5rem)/3)] md:w-[calc((100%-7rem)/3)]">
             <motion.div whileHover={{ y: -8 }} transition={{ type: 'spring', stiffness: 260, damping: 22 }}><EditPhone e={e} /></motion.div>
           </Reveal>
         ))}
