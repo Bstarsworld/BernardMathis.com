@@ -28,7 +28,7 @@ export const CLIENTS: { name: string; logo?: string; dark?: boolean }[] = [
   { name: 'Music Choice', logo: '/logos/music-choice.png' },
   { name: 'Cloud Microphones', logo: '/logos/cloud-microphones.png' },
   { name: 'Beeble AI', logo: '/logos/beeble.svg' },
-  { name: 'LyricStudio AI' },
+  { name: 'MelodyStudio', logo: '/logos/melody-studio.png', dark: true },
   { name: 'Pultec', logo: '/logos/pultec.jpg' },
   { name: 'Pressers Radio', logo: '/logos/pressers.png', dark: true },
   { name: 'Living Your Life Without Limits', logo: '/logos/lylwl-white.png', dark: true },
