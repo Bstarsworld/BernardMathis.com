@@ -42,22 +42,25 @@ export const Hero: React.FC = () => {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.03] text-xs font-mono text-white/70">
             <span className="w-2 h-2 rounded-full bg-red-500 rec" /> REC · making videos since age 15
           </motion.div>
-          <h1 className="mt-6 font-display font-extrabold tracking-tight leading-[0.88] text-[14.5vw] sm:text-[11vw] lg:text-[3.7rem] xl:text-[5rem] 2xl:text-[5.5rem] text-white">
-            {['Bernard', 'Mathis'].map((w, i) => (
-              <span key={w} className="block overflow-hidden"><motion.span className={`block ${i === 1 ? 'text-shine' : ''}`} variants={word} initial="hidden" animate="show" custom={i}>{w}</motion.span></span>
-            ))}
+          <h1 className="mt-6 font-display font-extrabold tracking-tight leading-[0.88] text-[12.5vw] sm:text-[11vw] lg:text-[3.3rem] xl:text-[4.2rem] 2xl:text-[4.8rem] text-white">
+            <span className="block overflow-hidden"><motion.span className="block" variants={word} initial="hidden" animate="show" custom={0}>Bernard</motion.span></span>
+            <span className="block overflow-hidden pb-[0.06em]">
+              <motion.span className="block whitespace-nowrap" variants={word} initial="hidden" animate="show" custom={1}>
+                <span className="text-shine">Mathis</span> <span className="text-gold text-[0.62em]">Jr.</span>
+              </motion.span>
+            </span>
           </h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6, duration: 1 }} className="mt-6 text-lg xl:text-xl text-white/80 font-light max-w-xl mx-auto">
             {ME.headline}. I shoot the story, cut it, and now I <span className="text-gold font-semibold">build the systems that edit it</span>.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8 }} className="mt-8 flex flex-wrap justify-center gap-3">
-            <button onClick={() => go('studio')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gold text-ink font-bold hover:bg-white transition-colors">
-              <Play className="w-4 h-4 fill-current" /> See what I built
+            <button onClick={() => go('about')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gold text-ink font-bold hover:bg-white transition-colors">
+              <Play className="w-4 h-4 fill-current" /> Meet Bernard
             </button>
-            <button onClick={() => go('work')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/15 text-white hover:bg-white/5 transition-colors">Watch the films</button>
+            <button onClick={() => go('studio')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/15 text-white hover:bg-white/5 transition-colors">See what I built</button>
           </motion.div>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }} className="mt-10 flex justify-center gap-6 sm:gap-10 text-white/60">
-            {[['17', 'years making video'], ['16', 'age at first music video'], ['24/7', 'my AI studio can edit']].map(([n, l]) => (
+            {[['17', 'years making video'], ['3', 'brands I run media for'], ['24/7', 'my AI studio can edit']].map(([n, l]) => (
               <div key={l}><div className="font-display text-3xl md:text-4xl font-bold text-white">{n}</div><div className="text-[10px] sm:text-xs font-mono mt-1 uppercase tracking-wider max-w-[9rem]">{l}</div></div>
             ))}
           </motion.div>

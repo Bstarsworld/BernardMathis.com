@@ -1,9 +1,9 @@
 import { WorkItem } from '../types';
 
 export const ME = {
-  name: 'Bernard Mathis',
+  name: 'Bernard Mathis Jr.',
   alias: 'Bstar',
-  headline: 'Videographer · Editor · Video Systems Developer',
+  headline: 'Digital Media Producer · Videographer · Video Systems Developer',
   location: 'Los Angeles Area, CA',
   company: 'Intrepid Media Giant, LLC',
   email: 'info@intrepidmediagiant.com',
@@ -51,11 +51,11 @@ export const LOOPS = [
 
 // Finished edits made by the Studio (vertical, with sound)
 export const EDITS = [
-  { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'A diorama visit and a voxel house that builds itself over "prevent, protect, preserve."' },
-  { id: 'edit-bernard-liquidglass', title: 'One Twenty Property Care', style: 'Liquid Glass', note: 'Frosted-glass cards, kinetic titles and the same 3D cutaways in a calmer look.' },
-  { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system: a museum of the steps.' },
-  { id: 'edit-claude-kinetic', title: 'Edit Videos With Claude', style: 'Kinetic Typography · AI avatar', note: 'The words become the picture: huge type that slams, whips, types itself and counts up on the beat, with the presenter cutting in for the big lines.' },
-  { id: 'edit-claude-kinetic-headless', title: 'Edit Videos With Claude', style: 'Kinetic Typography · Voice only', note: 'No presenter on screen at all. Just the voice, every phrase acted out in moving type, icons and light, in any brand colours.' },
+  { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'Starring my dad, Bernard Mathis, and his company. A diorama visit and a voxel house that builds itself.' },
+  { id: 'edit-bernard-liquidglass', title: 'One Twenty Property Care', style: 'Liquid Glass', note: 'Dad again: frosted-glass cards, kinetic titles and 3D cutaways in a calmer look.' },
+  { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system.' },
+  { id: 'edit-claude-kinetic', title: 'Edit Videos With Claude', style: 'Kinetic Typography · AI avatar', note: 'The words become the picture: huge type that slams and counts up on the beat.' },
+  { id: 'edit-claude-kinetic-headless', title: 'Edit Videos With Claude', style: 'Kinetic Typography · Voice only', note: 'No presenter at all: just the voice, acted out in moving type and light.' },
 ];
 
 export const STUDIO_STEPS = [
@@ -150,18 +150,6 @@ export const BUILDS: Build[] = [
       { src: '/shots/switchdeck-cuts.jpg', t: 'SwitchDeck: the cut log' },
     ],
   },
-  {
-    id: 'cloud',
-    name: 'Intrepid Cloud',
-    kicker: 'A filmmaker\'s own cloud',
-    text: 'Self-hosted media infrastructure I run: footage ingest with automatic proxies, private storage, client delivery and an AI filmmaking course.',
-  },
-  {
-    id: 'sign',
-    name: 'Sign and Send',
-    kicker: 'Paperwork, signed',
-    text: 'Send releases and contracts, collect signatures in the browser and keep the signed copy. Dozens of ready templates, built into Content 101.',
-  },
 ];
 
 // Intrepid Media Giant, LLC and its mascot, Intrepid Bot
@@ -170,7 +158,7 @@ export const COMPANY = {
   since: 'Incorporated at the end of 2019',
   text: [
     'At the end of 2019 I made it official and incorporated my own production company, Intrepid Media Giant, LLC.',
-    'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, the Studio and Content 101, and Intrepid Cloud, the infrastructure that delivers it all.',
+    'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, the Studio and Content 101.',
   ],
   bts: [
     { src: '/photos/bts-pressers-stage.jpg', t: 'The Pressers Draft shoot on the green screen stage' },
@@ -183,6 +171,36 @@ export const COMPANY = {
   ],
   points: ['Music videos & cyphers', 'Podcasts & interviews', 'Brand endorsements', 'Virtual production', 'AI video systems', 'Client delivery & cloud'],
 };
+
+// The shows Bernard helps run (Pressers Radio, Living Your Life Without Limits); loops in /public/media
+export const SHOWS = [
+  {
+    id: 'pressers',
+    name: 'Pressers Radio',
+    role: 'One of the founders · Head of Production',
+    logo: '/logos/pressers.png',
+    loop: 'pressers-loop',
+    text: 'I helped found Pressers Radio, a music and culture platform for independent artists, and I run its production: the cameras, lighting, sound, sets and the edit.',
+    points: ['Heat Check, the weekly music & sports show', 'The Pressers Draft, a full draft-night broadcast', 'Cyphers and live radio sessions', 'Built from the idea to the screen'],
+    video: 'pressers-heatcheck',
+  },
+  {
+    id: 'lylwl',
+    name: 'Living Your Life Without Limits',
+    role: 'Head of Production since 2021',
+    logo: '/logos/lylwl-white.png',
+    loop: 'lylwl-loop',
+    text: 'The health and wellness platform of Shannon Jackson, RN, "The People\'s Nurse". I run the media: I have filmed nearly every episode of her show, and I edit, publish and share every one of them.',
+    points: ['The LYLWL podcast, filmed in studio', 'Health talks with doctors and experts', 'Street Love community outreach', 'Every episode on every platform'],
+    video: 'lylwl-menshealth',
+  },
+];
+
+// the show episodes the Watch buttons open (in the same player as the films)
+export const SHOW_VIDEOS: WorkItem[] = [
+  { id: 'pressers-heatcheck', title: 'Heat Check · Pressers Radio', category: 'podcasts-series', categoryLabel: 'Pressers Radio', description: 'The weekly music and sports show from Pressers Radio.', detailedNote: 'Produced by Bstar, one of the founders and Head of Production.', videoId: 'Zmejmr_w-n4', videoType: 'regular', tags: ['Podcast', 'Pressers'], software: ['DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/Zmejmr_w-n4/hqdefault.jpg' },
+  { id: 'lylwl-menshealth', title: "Men's Health Matters · LYLWL", category: 'podcasts-series', categoryLabel: 'Living Your Life Without Limits', description: 'Shannon Jackson, RN, "The People\'s Nurse", on the wake-up call every man needs.', detailedNote: 'Filmed and edited by Bstar, Head of Production.', videoId: '4y-v7lYIWAs', videoType: 'regular', tags: ['Podcast', 'Health'], software: ['Panasonic GH6', 'DaVinci Resolve Studio'], thumbnailUrl: 'https://i.ytimg.com/vi/4y-v7lYIWAs/hqdefault.jpg' },
+];
 
 // Filmmaking work (YouTube)
 export const WORK: WorkItem[] = [
@@ -197,15 +215,14 @@ export const WORK: WorkItem[] = [
 
 // The story so far (from Bernard's resume; nothing about his current employer)
 export const STORY = [
-  { when: 'Age 15', title: 'First camera', text: 'Started making videos in high school. It has been the one thing I never stopped doing.' },
-  { when: '2010 – 2012', title: 'First music video, first AV booth', text: 'Shot my first music video at 16, and ran the audio, video, projection, lighting and livestream for weekly services at Praise United IFMC Church.' },
-  { when: '2012 – 2014', title: 'The Los Angeles Film School', text: 'Studied Film Science at The Los Angeles Film School in Hollywood, California.' },
-  { when: '2013 – 2020', title: 'DJ & AV technician', text: 'Ran professional sound in high-volume live venues for Déjà Vu: real-time troubleshooting, consistent sound, the show never stops.' },
-  { when: '2019', title: 'Incorporated Intrepid Media Giant, LLC', text: 'At the end of 2019 I made it official: my own production company, handling client relations, timelines, and on-location and studio productions delivered on budget.' },
-  { when: '2021 – 2024', title: 'Virtual production at MyStudio Montrose', text: 'Green screen and virtual production with VR systems, DeckLink capture, Blackmagic Ultimatte and Unreal Engine, plus podcast production in Pro Tools.' },
-  { when: '2021 – now', title: 'Head of Production, Living Your Life Without Limits', text: 'Full media operations: recording, editing, publishing and distributing podcasts and community outreach across every platform.' },
-  { when: '2024 – now', title: 'Head of Production, Pressers', text: 'Filming and technical production for recorded radio performances: cameras, lighting, audio capture and post, delivered broadcast-ready.' },
-  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school with its own toolkit, a garment studio, a virtual production suite and the tools behind them.' },
+  { when: 'Age 15 – 2012', title: 'First camera, first AV booth', text: 'Started making videos in high school and never stopped. Ran audio, video, lighting and the livestream for weekly services at Praise United IFMC Church.' },
+  { when: '2012 – 2014', title: 'The Los Angeles Film School', text: 'Studied Film Science in Hollywood, California.' },
+  { when: '2013 – 2020', title: 'DJ & AV technician', text: 'Ran sound in packed live venues for Déjà Vu: the show never stops.' },
+  { when: '2019', title: 'Founded Intrepid Media Giant, LLC', text: 'My own production company: clients, shoots and studio productions, delivered on budget.' },
+  { when: '2021 – 2024', title: 'Virtual production, MyStudio Montrose', text: 'Green screen and virtual production with Unreal Engine, Ultimatte and live capture.' },
+  { when: '2021 – now', title: 'Head of Production, Living Your Life Without Limits', text: 'I run the media for Shannon Jackson, RN: filming, editing and publishing the show.' },
+  { when: '2024 – now', title: 'A founder of Pressers Radio', text: 'One of the founders and Head of Production: Heat Check, radio sessions, cyphers and the Pressers Draft.' },
+  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school, a garment studio and a virtual production suite.' },
 ];
 
 // Community and training

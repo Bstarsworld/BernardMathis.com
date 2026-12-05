@@ -25,7 +25,7 @@ const EditPhone: React.FC<{ e: typeof EDITS[number] }> = ({ e }) => {
       </Phone>
       <div className="mt-5">
         <div className="text-[11px] font-mono tracking-[0.25em] uppercase text-gold">{e.style}</div>
-        <h3 className="mt-1.5 font-display text-xl font-bold text-white">{e.title}</h3>
+        <h3 className="mt-1.5 font-display text-lg font-bold text-white">{e.title}</h3>
         <p className="mt-1.5 text-sm text-white/60 leading-relaxed">{e.note}</p>
       </div>
     </div>
@@ -33,13 +33,13 @@ const EditPhone: React.FC<{ e: typeof EDITS[number] }> = ({ e }) => {
 };
 
 export const Edits: React.FC = () => (
-  <section id="edits" className="relative py-28 md:py-36 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
+  <section id="edits" className="relative py-20 md:py-28 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
     <div className="max-w-7xl mx-auto px-4 md:px-8">
       <SectionHead kicker="Finished edits" center title={<>Raw take in. <span className="text-gold">This</span> out.</>}
         text="Real videos my system edited end to end: every caption, cut, 3D shot, logo and sound. Tap one to watch it with sound." />
-      <div className="flex flex-wrap justify-center gap-10 md:gap-14 max-w-5xl mx-auto">
+      <div className="flex flex-wrap justify-center gap-8 lg:gap-6">
         {EDITS.map((e, i) => (
-          <Reveal key={e.id} delay={(i % 3) * 0.12} className="w-full sm:w-[calc((100%-5rem)/3)] md:w-[calc((100%-7rem)/3)]">
+          <Reveal key={e.id} delay={(i % 3) * 0.12} className="w-[78%] sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/5)]">
             <motion.div whileHover={{ y: -8 }} transition={{ type: 'spring', stiffness: 260, damping: 22 }}><EditPhone e={e} /></motion.div>
           </Reveal>
         ))}

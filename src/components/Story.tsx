@@ -10,10 +10,10 @@ export const Story: React.FC = () => {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start 70%', 'end 60%'] });
   const fill = useTransform(scrollYProgress, [0, 1], ['0%', '100%']);
   return (
-    <section id="story" className="relative py-28 md:py-36">
+    <section id="about" className="relative py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-4 md:px-8 grid lg:grid-cols-[0.95fr_1.05fr] gap-14 items-start">
         <div className="lg:sticky lg:top-24">
-          <SectionHead kicker="Background & expertise" title={<>A lifelong videographer who <span className="text-gold">learned to build</span>.</>} />
+          <SectionHead kicker="Who I am · a lifelong videographer who learned to build" title={<>Meet <span className="text-gold">Bernard Mathis Jr.</span></>} />
           <Reveal>
             <figure className="relative rounded-3xl overflow-hidden border border-white/10 max-w-lg shadow-[0_40px_90px_-30px_rgba(0,0,0,0.9)]">
               <img src={ME.family} alt={`${ME.name} with his family`} className="w-full h-auto block" loading="lazy" />
@@ -33,9 +33,9 @@ export const Story: React.FC = () => {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-lg text-white/65 leading-relaxed">
-              I've been making videos since I was 15 and shot my first music video at 16. Since then: more than ten years of AV, live sound, livestreaming,
-              studio and virtual production, from church services and packed venues to radio sessions and podcasts. Today I'm Head of Production for
-              Pressers and Living Your Life Without Limits, I run {ME.company}, and I build the systems that make video, so one person can produce like a full team.
+              I'm a digital media producer from LA. I've been making videos since I was 15: more than ten years of AV, live sound, livestreaming
+              and virtual production, from church services and packed venues to radio sessions and podcasts. Today I run {ME.company}, I'm one of
+              the founders of Pressers Radio, I run the media for Living Your Life Without Limits, and I build the systems that let one person produce like a full team.
             </p>
           </Reveal>
           <Reveal delay={0.15}>

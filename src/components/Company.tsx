@@ -13,7 +13,7 @@ const BehindTheScenes: React.FC = () => {
     <div className="relative max-w-7xl mx-auto px-4 md:px-8 mt-24">
       <Reveal><div className="text-[11px] font-mono tracking-[0.3em] uppercase text-gold">Behind the scenes</div></Reveal>
       <Reveal delay={0.05}><h3 className="mt-3 font-display text-3xl md:text-5xl font-bold text-white">On the job.</h3></Reveal>
-      <div className="mt-10 grid grid-cols-2 md:grid-cols-4 auto-rows-[210px] sm:auto-rows-[270px] lg:auto-rows-[340px] gap-3 md:gap-4">
+      <div className="mt-10 grid grid-cols-2 md:grid-cols-4 auto-rows-[210px] sm:auto-rows-[270px] lg:auto-rows-[250px] gap-3 md:gap-4">
         {COMPANY.bts.map((p, i) => (
           <Reveal key={p.src} delay={(i % 4) * 0.07} className={i === 0 ? 'col-span-2' : ''}>
             <motion.button whileHover={{ scale: 1.02 }} transition={{ type: 'spring', stiffness: 300, damping: 24 }} onClick={() => setLb(i)}

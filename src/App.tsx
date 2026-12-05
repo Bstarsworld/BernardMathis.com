@@ -4,7 +4,7 @@
  */
 
 import React, { useState } from 'react';
-import { WORK } from './data/site';
+import { WORK, SHOW_VIDEOS } from './data/site';
 import { WorkItem } from './types';
 import { Nav } from './components/Nav';
 import { Hero } from './components/Hero';
@@ -12,7 +12,8 @@ import { Clients } from './components/Clients';
 import { Studio } from './components/Studio';
 import { Edits } from './components/Edits';
 import { Content101 } from './components/Content101';
-import { ProductSection } from './components/Builds';
+import { Builds } from './components/Builds';
+import { Shows } from './components/Shows';
 import { Work } from './components/Work';
 import { Company } from './components/Company';
 import { Story } from './components/Story';
@@ -28,20 +29,18 @@ export default function App() {
       <main>
         <Hero />
         <Clients />
+        <Story />
         <Studio />
         <Edits />
         <Content101 />
-        <ProductSection id="previs" n={1} />
-        <ProductSection id="vaultos" n={2} flip />
-        <ProductSection id="switchdeck" n={3} />
-        <ProductSection id="ro3d" n={4} flip />
-        <Work onPlay={setActive} />
+        <Builds />
         <Company />
-        <Story />
+        <Shows onPlay={setActive} />
+        <Work onPlay={setActive} />
         <Contact />
       </main>
       <WalkingBot />
-      <VideoModal item={active} items={WORK} onClose={() => setActive(null)} onSelect={setActive} />
+      <VideoModal item={active} items={[...WORK, ...SHOW_VIDEOS]} onClose={() => setActive(null)} onSelect={setActive} />
     </div>
   );
 }

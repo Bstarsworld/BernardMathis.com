@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { ArrowUpRight, GraduationCap, FlaskConical } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { C101 } from '../data/site';
 import { Reveal, SectionHead, Lightbox } from './ui';
 
@@ -10,7 +10,7 @@ const BIG = new Set([0, 1]);
 export const Content101: React.FC = () => {
   const [lb, setLb] = useState<number | null>(null);
   return (
-    <section id="content101" className="relative py-28 md:py-36 overflow-hidden">
+    <section id="content101" className="relative py-24 md:py-32 overflow-hidden">
       <div className="absolute -top-40 right-[-20%] w-[70%] h-[60%] rounded-full bg-gold/10 blur-[120px] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
@@ -38,10 +38,6 @@ export const Content101: React.FC = () => {
               </motion.button>
             </Reveal>
           ))}
-        </div>
-        <div className="mt-10 grid md:grid-cols-2 gap-4">
-          <Reveal><div className="flex gap-4 items-start rounded-2xl border border-white/10 bg-white/[0.03] p-6"><GraduationCap className="w-8 h-8 text-gold shrink-0" /><div><h3 className="font-display font-bold text-white text-lg">The Lecture Hall</h3><p className="mt-1 text-white/60 text-sm leading-relaxed">Video lessons that teach the craft of making content, sitting right next to the tools that do it.</p></div></div></Reveal>
-          <Reveal delay={0.1}><div className="flex gap-4 items-start rounded-2xl border border-white/10 bg-white/[0.03] p-6"><FlaskConical className="w-8 h-8 text-gold shrink-0" /><div><h3 className="font-display font-bold text-white text-lg">The Lab</h3><p className="mt-1 text-white/60 text-sm leading-relaxed">Drop a file in, press one button, download the result.</p></div></div></Reveal>
         </div>
       </div>
       <Lightbox items={C101.shots} index={lb} onClose={() => setLb(null)} onIndex={setLb} />

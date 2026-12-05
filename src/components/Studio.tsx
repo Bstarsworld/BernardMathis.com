@@ -1,16 +1,17 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Film, AudioLines, Clapperboard, Box, Rocket } from 'lucide-react';
-import { LOOPS, STUDIO_STEPS, STUDIO_STATS, STUDIO_SCREENS } from '../data/site';
-import { Reveal, SectionHead, LoopVideo, CountUp, BrowserFrame, Lightbox } from './ui';
+import { LOOPS, STUDIO_STEPS, STUDIO_SCREENS } from '../data/site';
+import { Reveal, SectionHead, LoopVideo, BrowserFrame, Lightbox } from './ui';
 
 const ICONS = [Film, AudioLines, Clapperboard, Box, Rocket];
+const SHOWN = ['3d-diorama', '3d-blocks', '3d-gallery', '3d-butterfly', '3d-posters', '3d-brands'];
 
 export const Studio: React.FC = () => {
   const shots = STUDIO_SCREENS.map((b) => ({ src: b.shot, t: b.name }));
   const [lb, setLb] = useState<number | null>(null);
   return (
-    <section id="studio" className="relative py-28 md:py-36">
+    <section id="studio" className="relative py-24 md:py-32">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <SectionHead kicker="Flagship build · The Studio"
           title={<>I built an AI studio that <span className="text-gold">edits like a pro team</span>.</>}
@@ -36,30 +37,17 @@ export const Studio: React.FC = () => {
           </div>
         </div>
 
-        {/* numbers */}
-        <div className="mt-14 grid sm:grid-cols-3 gap-4">
-          {STUDIO_STATS.map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.08}>
-              <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.05] to-transparent p-6">
-                <div className="font-display text-[1.7rem] sm:text-4xl md:text-5xl font-extrabold text-white whitespace-nowrap"><CountUp to={s.n} suffix={s.suffix} /></div>
-                <div className="mt-2 text-sm text-white/55">{s.label}</div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-
         {/* the 3D looks, playing */}
-        <div className="mt-28">
+        <div className="mt-20">
           <SectionHead kicker="Custom 3D, rendered per video" title={<>Every cutaway is a <span className="text-gold">real 3D scene</span>.</>}
-            text="Every cutaway is built in 3D from what the speaker actually says, made for that video alone. Here are the looks it picks from." />
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
-            {LOOPS.map((l, i) => (
-              <Reveal key={l.id} delay={(i % 3) * 0.08}>
+            text="Built from what the speaker actually says, made for that video alone. A few of the looks:" />
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            {LOOPS.filter((l) => SHOWN.includes(l.id)).map((l, i) => (
+              <Reveal key={l.id} delay={(i % 6) * 0.06}>
                 <motion.div whileHover={{ y: -6 }} className="group relative rounded-2xl overflow-hidden border border-white/10 bg-black aspect-[960/1140]">
                   <LoopVideo src={`/media/${l.id}.mp4`} poster={`/media/${l.id}.jpg`} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
-                  <div className="absolute inset-x-0 bottom-0 p-4 md:p-5 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
-                    <h3 className="font-display font-bold text-white text-base md:text-xl">{l.title}</h3>
-                    <p className="mt-1 text-xs md:text-sm text-white/65 leading-snug">{l.note}</p>
+                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                    <h3 className="font-display font-bold text-white text-sm md:text-base">{l.title}</h3>
                   </div>
                 </motion.div>
               </Reveal>
@@ -68,7 +56,7 @@ export const Studio: React.FC = () => {
         </div>
 
         {/* Mission Control and Money Printer AI */}
-        <div className="mt-28 grid lg:grid-cols-2 gap-8">
+        <div className="mt-20 grid lg:grid-cols-2 gap-8">
           {STUDIO_SCREENS.map((b, i) => (
             <Reveal key={b.id} delay={i * 0.1}>
               <div className="h-full">
