@@ -39,7 +39,7 @@ export const Builds: React.FC = () => {
                   {shots.map((s, i) => (
                     <button key={s.src} onClick={() => setMain(i)} aria-label={s.t}
                       className={`w-full aspect-video rounded-lg overflow-hidden border-2 transition-all ${i === main ? 'border-gold' : 'border-transparent opacity-55 hover:opacity-100'}`}>
-                      <img src={s.src} alt="" className="w-full h-full object-cover" loading="lazy" />
+                      <img src={s.src} alt={s.t} className="w-full h-full object-cover" loading="lazy" />
                     </button>
                   ))}
                 </div>

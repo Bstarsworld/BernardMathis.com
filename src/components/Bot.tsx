@@ -92,7 +92,7 @@ export const WalkingBot: React.FC = () => {
                   'shadow-intensity': '0.8', exposure: '1.05', loading: 'eager',
                   style: { width: '100%', height: '100%', background: 'transparent', '--poster-color': 'transparent' },
                 })
-              : <img src={POSTER} alt="" className="w-full h-full object-contain" />}
+              : <img src={POSTER} alt="Intrepid Bot, a robot videographer mascot" className="w-full h-full object-contain" />}
           </div>
           <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-2/3 h-2 rounded-full bg-black/50 blur-sm" />
         </motion.div>

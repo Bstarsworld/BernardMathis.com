@@ -1,0 +1,30 @@
+# Bernard Mathis Jr. (Bstar)
+
+> Bernard Mathis Jr., known as Bstar, is a digital media producer, videographer and video systems developer from the Los Angeles area. He has made videos since age 15, founded the production company Intrepid Media Giant, LLC in 2019, is one of the founders and Head of Production of Pressers Radio, and has been Head of Production for Living Your Life Without Limits since 2021. He builds AI video systems that turn a raw take, or an AI avatar, into a finished edit with custom 3D animation, motion graphics, captions and sound.
+
+Contact: info@intrepidmediagiant.com
+
+## Career
+- Started in high school running audio, video, lighting and livestreams for weekly church services.
+- 2012–2014: The Los Angeles Film School, Film Science, Hollywood, California.
+- 2013–2020: DJ and AV technician in live venues.
+- 2019: founded Intrepid Media Giant, LLC (https://intrepidmediagiant.com/).
+- 2021–2024: green screen and virtual production with Unreal Engine and Ultimatte.
+- 2021–now: Head of Production, Living Your Life Without Limits.
+- 2024–now: one of the founders and Head of Production, Pressers Radio (Heat Check, cyphers, radio sessions, the Pressers Draft).
+- Community: Blackmagic Collective, Blackmagic Film Festival volunteer, NAMM Show volunteer since 2022, Adobe Live community member.
+
+## What he built
+- The Studio: an AI editing studio that hears every word, storyboards each line, renders custom 3D animation for that video alone and delivers a finished, captioned edit.
+- Money Printer AI: an AI avatar presents a generated script, and the system hands back a finished edit.
+- Content 101 (https://content101.app): a creator school with its own toolkit (AI editing, captions, relighting, color, a live camera coach, a planner).
+- PreVis Studio, VaultOS, SwitchDeck and Ro 3D: software for virtual production, private media storage, live switching and 3D garment design.
+
+## Skills
+Videography, editing and color, live sound and AV, livestreaming, virtual production, Dante and NDI, Unreal Engine, AI systems, full-stack apps.
+
+## Links
+- https://bernardmathis.com/
+- https://www.instagram.com/bstarsworld
+- https://www.linkedin.com/in/bstarsworld/
+- https://github.com/Bstarsworld
