@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { C101 } from '../data/site';
 import { Reveal, SectionHead, Lightbox } from './ui';
 
-// a bento grid: the big shots span two columns
+// a bento grid: the two big shots share the first row, the rest sit four to a row
 const BIG = new Set([0, 1]);
 
 export const Content101: React.FC = () => {
@@ -25,10 +25,10 @@ export const Content101: React.FC = () => {
             </motion.a>
           </Reveal>
         </div>
-        {/* the two best shots large, the rest in a row of three */}
-        <div className="grid grid-cols-6 gap-3 md:gap-4">
+        {/* the two best shots large, the rest in a row of four */}
+        <div className="grid grid-cols-12 gap-3 md:gap-4">
           {C101.shots.map((s, i) => (
-            <Reveal key={s.src} delay={(i % 3) * 0.06} className={BIG.has(i) ? 'col-span-6 md:col-span-3' : 'col-span-2'}>
+            <Reveal key={s.src} delay={(i % 3) * 0.06} className={BIG.has(i) ? 'col-span-12 md:col-span-6' : 'col-span-6 md:col-span-3'}>
               <motion.button whileHover={{ scale: 1.02 }} transition={{ type: 'spring', stiffness: 300, damping: 25 }}
                 onClick={() => setLb(i)} className="group relative block w-full h-full rounded-xl overflow-hidden border border-white/10 bg-[#0d0d12] cursor-zoom-in">
                 <img src={s.src} alt={s.t} loading="lazy" className="w-full h-full object-cover aspect-[16/10] transition-transform duration-700 group-hover:scale-105" />

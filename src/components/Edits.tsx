@@ -39,7 +39,7 @@ export const Edits: React.FC = () => (
         text="Real videos my system edited end to end: every caption, cut, 3D shot, logo and sound. Tap one to watch it with sound." />
       <div className="flex flex-wrap justify-center gap-8 lg:gap-6">
         {EDITS.map((e, i) => (
-          <Reveal key={e.id} delay={(i % 3) * 0.12} className="w-[78%] sm:w-[calc((100%-4rem)/3)] lg:w-[calc((100%-6rem)/5)]">
+          <Reveal key={e.id} delay={(i % 3) * 0.12} className="w-[78%] sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4.5rem)/4)] max-w-[300px]">
             <motion.div whileHover={{ y: -8 }} transition={{ type: 'spring', stiffness: 260, damping: 22 }}><EditPhone e={e} /></motion.div>
           </Reveal>
         ))}

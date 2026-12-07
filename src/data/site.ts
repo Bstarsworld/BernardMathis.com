@@ -52,7 +52,6 @@ export const LOOPS = [
 // Finished edits made by the Studio (vertical, with sound)
 export const EDITS = [
   { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'Starring my dad, Bernard Mathis, and his company. A diorama visit and a voxel house that builds itself.' },
-  { id: 'edit-bernard-liquidglass', title: 'One Twenty Property Care', style: 'Liquid Glass', note: 'Dad again: frosted-glass cards, kinetic titles and 3D cutaways in a calmer look.' },
   { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system.' },
   { id: 'edit-claude-kinetic', title: 'Edit Videos With Claude', style: 'Kinetic Typography · AI avatar', note: 'The words become the picture: huge type that slams and counts up on the beat.' },
   { id: 'edit-claude-kinetic-headless', title: 'Edit Videos With Claude', style: 'Kinetic Typography · Voice only', note: 'No presenter at all: just the voice, acted out in moving type and light.' },
@@ -77,6 +76,7 @@ export const C101 = {
   url: 'https://content101.app',
   shots: [
     { src: '/shots/c101-landing.jpg', t: 'The landing page' },
+    { src: '/shots/c101-focus.jpg', t: 'Focus: a soft face, sharpened (before and after)' },
     { src: '/shots/c101-director-before-after.jpg', t: 'Director: the storyboard, then the finished video' },
     { src: '/shots/c101-portal.jpg', t: 'The Student Portal' },
     { src: '/shots/c101-relight.jpg', t: 'Relight' },
