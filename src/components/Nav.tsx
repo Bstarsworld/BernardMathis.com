@@ -6,7 +6,7 @@ import { ME } from '../data/site';
 // "Hire me" opens an email to the business inbox
 const HIRE = `mailto:${ME.email}?subject=${encodeURIComponent('Project inquiry')}`;
 
-const LINKS = [['about', 'About'], ['studio', 'The Studio'], ['content101', 'Content 101'], ['builds', 'Builds'], ['company', 'Company'], ['shows', 'Pressers · LYLWL'], ['work', 'Films']];
+const LINKS = [['about', 'About'], ['creations', 'My Creations'], ['company', 'Company'], ['shows', 'Pressers · LYLWL'], ['work', 'Films']];
 
 export const Nav: React.FC = () => {
   const { scrollYProgress } = useScroll();

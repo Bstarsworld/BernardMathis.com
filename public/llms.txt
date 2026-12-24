@@ -1,6 +1,6 @@
 # Bernard Mathis Jr. (Bstar)
 
-> Bernard Mathis Jr., known as Bstar, is a digital media producer, videographer and video systems developer from the Los Angeles area. He has made videos since age 15, founded the production company Intrepid Media Giant, LLC in 2019, is one of the founders and Head of Production of Pressers Radio, and has been Head of Production for Living Your Life Without Limits since 2021. He builds AI video systems that turn a raw take, or an AI avatar, into a finished edit with custom 3D animation, motion graphics, captions and sound.
+> Bernard Mathis Jr., known as Bstar, is a digital media producer, videographer and video systems developer from the Los Angeles area. He has made videos since age 15, founded the production company Intrepid Media Giant, LLC in 2019, is one of the founders and Head of Production of Pressers Radio, and has been Head of Production for Living Your Life Without Limits since 2021. He also builds his own software, including Intrepid DAW (a free recording studio in the browser), Content 101 (a creator school with its own toolkit), an AI editing system and Science with Violet (science games for kids).
 
 Contact: info@intrepidmediagiant.com
 
@@ -15,9 +15,10 @@ Contact: info@intrepidmediagiant.com
 - Community: Blackmagic Collective, Blackmagic Film Festival volunteer, NAMM Show volunteer since 2022, Adobe Live community member.
 
 ## What he built
-- The Studio: an AI editing studio that hears every word, storyboards each line, renders custom 3D animation for that video alone and delivers a finished, captioned edit.
-- Money Printer AI: an AI avatar presents a generated script, and the system hands back a finished edit.
-- Content 101 (https://content101.app): a creator school with its own toolkit (AI editing, captions, relighting, color, a live camera coach, a planner).
+- Intrepid DAW (https://intrepiddaw.com): a free recording studio in the browser, with recording, a drum machine, 140 instruments, a mixer and live collaboration.
+- Content 101 (https://content101.app): a creator school with its own toolkit (shorts, captions, upscaling, relighting, color, a live camera coach, a planner).
+- The Studio: an AI editing system that turns a raw take, or an AI avatar, into a finished, captioned video with custom 3D animation.
+- Science with Violet (https://sciencewithviolet.com): free 3D science games and experiments for kids.
 - PreVis Studio, VaultOS, SwitchDeck and Ro 3D: software for virtual production, private media storage, live switching and 3D garment design.
 
 ## Skills

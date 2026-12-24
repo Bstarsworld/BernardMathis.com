@@ -2,13 +2,13 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform, type Variants } from 'motion/react';
 import { ArrowDown, Play } from 'lucide-react';
 import { ME } from '../data/site';
-import { LoopVideo, Phone } from './ui';
+import { BrowserFrame } from './ui';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 const word: Variants = { hidden: { y: '110%' }, show: (i: number) => ({ y: 0, transition: { duration: 1, delay: 0.15 + i * 0.12, ease: EASE } }) };
 
-// Three balanced columns: Bernard's portrait on the left, his name and the pitch in the middle, and the deck of three
-// phones (a finished edit and two 3D shots) on the right, each drifting at its own speed as you scroll.
+// Three balanced columns: Bernard's portrait on the left, his name and the pitch in the middle, and three of his
+// creations (Intrepid DAW, Content 101, Science with Violet) on the right, each drifting at its own speed as you scroll.
 export const Hero: React.FC = () => {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] });
@@ -51,31 +51,31 @@ export const Hero: React.FC = () => {
             </span>
           </h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6, duration: 1 }} className="mt-6 text-lg xl:text-xl text-white/80 font-light max-w-xl mx-auto">
-            {ME.headline}. I shoot the story, cut it, and now I <span className="text-gold font-semibold">build the systems that edit it</span>.
+            {ME.headline}. I shoot the story, cut it, and <span className="text-gold font-semibold">build the apps creators use</span>.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8 }} className="mt-8 flex flex-wrap justify-center gap-3">
             <button onClick={() => go('about')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gold text-ink font-bold hover:bg-white transition-colors">
               <Play className="w-4 h-4 fill-current" /> Meet Bernard
             </button>
-            <button onClick={() => go('studio')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/15 text-white hover:bg-white/5 transition-colors">See what I built</button>
+            <button onClick={() => go('creations')} className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/15 text-white hover:bg-white/5 transition-colors">See what I built</button>
           </motion.div>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }} className="mt-10 flex justify-center gap-6 sm:gap-10 text-white/60">
-            {[['17', 'years making video'], ['3', 'brands I run media for'], ['24/7', 'my AI studio can edit']].map(([n, l]) => (
+            {[['17', 'years making video'], ['3', 'brands I run media for'], ['8', 'apps & systems built']].map(([n, l]) => (
               <div key={l}><div className="font-display text-3xl md:text-4xl font-bold text-white">{n}</div><div className="text-[10px] sm:text-xs font-mono mt-1 uppercase tracking-wider max-w-[9rem]">{l}</div></div>
             ))}
           </motion.div>
         </motion.div>
 
-        {/* right: the deck of three phones, drifting at different speeds */}
+        {/* right: three creations, stacked and drifting at different speeds */}
         <div className="relative h-[520px] lg:h-[500px] xl:h-[600px] w-full max-w-[520px] mx-auto hidden sm:block">
-          <motion.div style={{ y: y2 }} initial={{ opacity: 0, y: 60, rotate: -8 }} animate={{ opacity: 1, rotate: -8 }} transition={{ delay: 0.3, duration: 1.1 }} className="absolute -left-[3%] top-[18%] w-[42%]">
-            <Phone><LoopVideo src="/media/3d-butterfly.mp4" poster="/media/3d-butterfly.jpg" className="w-full h-full object-cover" /></Phone>
+          <motion.div style={{ y: y2 }} initial={{ opacity: 0, y: 60, rotate: -3 }} animate={{ opacity: 1, rotate: -3 }} transition={{ delay: 0.15, duration: 1.1 }} className="absolute left-0 top-[4%] w-[88%]">
+            <BrowserFrame src="/shots/daw-edit.jpg" alt="Intrepid DAW, a free recording studio in the browser" onClick={() => go('daw')} />
           </motion.div>
-          <motion.div style={{ y: y1 }} initial={{ opacity: 0, y: 80 }} animate={{ opacity: 1 }} transition={{ delay: 0.15, duration: 1.1 }} className="absolute left-[24%] top-[4%] w-[52%] z-10">
-            <Phone><LoopVideo src="/media/edit-bernard-3dstudio.mp4" poster="/media/edit-bernard-3dstudio.jpg" className="w-full h-full object-cover" /></Phone>
+          <motion.div style={{ y: y1 }} initial={{ opacity: 0, y: 80, rotate: 3 }} animate={{ opacity: 1, rotate: 3 }} transition={{ delay: 0.3, duration: 1.1 }} className="absolute right-0 top-[36%] w-[80%] z-10">
+            <BrowserFrame src="/shots/c101-portal.jpg" alt="Content 101, a creator school with its own toolkit" onClick={() => go('content101')} />
           </motion.div>
-          <motion.div style={{ y: y3 }} initial={{ opacity: 0, y: 60, rotate: 8 }} animate={{ opacity: 1, rotate: 8 }} transition={{ delay: 0.45, duration: 1.1 }} className="absolute -right-[3%] top-[26%] w-[42%]">
-            <Phone><LoopVideo src="/media/3d-gallery.mp4" poster="/media/3d-gallery.jpg" className="w-full h-full object-cover" /></Phone>
+          <motion.div style={{ y: y3 }} initial={{ opacity: 0, y: 60, rotate: -2 }} animate={{ opacity: 1, rotate: -2 }} transition={{ delay: 0.45, duration: 1.1 }} className="absolute left-[2%] top-[68%] w-[70%] z-20">
+            <BrowserFrame src="/shots/violet-home.jpg" alt="Science with Violet, a 3D science world for kids" onClick={() => go('violet')} />
           </motion.div>
         </div>
       </div>

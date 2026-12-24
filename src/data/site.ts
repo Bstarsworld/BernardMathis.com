@@ -36,76 +36,71 @@ export const CLIENTS: { name: string; logo?: string; dark?: boolean }[] = [
   { name: 'Déjà Vu Showgirls', logo: '/logos/deja-vu.png' },
 ];
 
-// The Studio's 3D animation templates (silent loops in /public/media)
-export const LOOPS = [
-  { id: '3d-diorama', title: 'Tiny Diorama', note: 'A miniature world acts out a service in steps.' },
-  { id: '3d-blocks', title: 'Toy Blocks', note: 'Any numbers said become towers that drop in with weight.' },
-  { id: '3d-gallery', title: 'Museum Gallery', note: 'A list or timeline, one lit exhibit per point.' },
-  { id: '3d-exploded', title: 'Exploded View', note: 'A house comes apart into the systems named.' },
-  { id: '3d-voxel-house', title: 'Voxel Build', note: 'A cube model builds itself in stages, word by word.' },
-  { id: '3d-butterfly', title: 'Any-Subject Voxel', note: 'Egg → larva → wings: whatever the speaker is talking about.' },
-  { id: '3d-stack', title: 'Layer Stack', note: 'Anything taken apart into its layers, each labelled.' },
-  { id: '3d-posters', title: 'Icon Posters', note: '2,400 subjects drawn as screen-print posters.' },
-  { id: '3d-brands', title: 'Brand Wall', note: 'Real logos of the companies named, on the word.' },
-];
+// link: only for the ones open to the public. For the rest, visitors read about them and see the pictures.
+export type Build = { id: string; name: string; kicker: string; text: string; points: string[]; shots: { src: string; t: string }[]; link?: { url: string; label: string } };
 
-// Finished edits made by the Studio (vertical, with sound)
-export const EDITS = [
-  { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', style: '3D Studio', note: 'Starring my dad, Bernard Mathis, and his company. A diorama visit and a voxel house that builds itself.' },
-  { id: 'edit-claude-gallery', title: 'Edit Videos With Claude', style: '3D Studio · AI avatar', note: 'Written, voiced and edited start to finish by the system.' },
-  { id: 'edit-claude-kinetic', title: 'Edit Videos With Claude', style: 'Kinetic Typography · AI avatar', note: 'The words become the picture: huge type that slams and counts up on the beat.' },
-  { id: 'edit-claude-kinetic-headless', title: 'Edit Videos With Claude', style: 'Kinetic Typography · Voice only', note: 'No presenter at all: just the voice, acted out in moving type and light.' },
-];
-
-export const STUDIO_STEPS = [
-  { k: 'Footage, or none', d: 'A raw take you filmed, or an AI avatar if you would rather not film at all.' },
-  { k: 'Every word heard', d: 'It hears the whole take and catches every word, spelled exactly right.' },
-  { k: 'A storyboard', d: 'Every line gets a visual that matches exactly what is being said.' },
-  { k: 'Custom 3D & motion', d: '3D animation made for that video alone, plus motion graphics and sound design.' },
-  { k: 'Finished & ready', d: 'A polished, captioned edit, ready to post anywhere.' },
-];
-
-export const STUDIO_STATS = [
-  { n: 9, suffix: '', label: '3D animation looks' },
-  { n: 2400, suffix: '+', label: 'subjects it can draw' },
-  { n: 5800, suffix: '+', label: 'brand logos it knows' },
-];
-
-// Content 101: screenshots in /public/shots. The one app the site links to, because it is open for sign-ups.
-export const C101 = {
-  url: 'https://content101.app',
-  shots: [
-    { src: '/shots/c101-landing.jpg', t: 'The landing page' },
-    { src: '/shots/c101-focus.jpg', t: 'Focus: a soft face, sharpened (before and after)' },
-    { src: '/shots/c101-director-before-after.jpg', t: 'Director: the storyboard, then the finished video' },
-    { src: '/shots/c101-portal.jpg', t: 'The Student Portal' },
-    { src: '/shots/c101-relight.jpg', t: 'Relight' },
-    { src: '/shots/c101-coach.jpg', t: 'Camera Coach' },
-  ],
-};
-
-// The Studio's own screens (shown in The Studio section)
-export const STUDIO_SCREENS = [
+// My creations, in the order they are shown: one row each, all in the same layout
+export const CREATIONS: Build[] = [
   {
-    id: 'mission',
-    name: 'Mission Control',
-    kicker: 'Live operations console',
-    text: 'The cockpit of the Studio: live GPU, CPU, memory, storage and network gauges, every job in the queue, and a flight recorder that catches every error in full so nothing breaks silently.',
-    shot: '/shots/studio-mission.jpg',
+    id: 'daw',
+    name: 'Intrepid DAW',
+    kicker: 'A free recording studio in your browser',
+    text: 'A full music studio that opens in a browser tab. Record vocals, make beats, play instruments, mix, and work on the same song with someone else live. There is nothing to install, and it is free.',
+    points: ['Record, comp and edit vocals', 'Drum machine and piano roll', '140 instruments and drum kits', 'A full mixer with vocal effects', 'Make music together, live', 'Saves to the cloud as you work'],
+    shots: [
+      { src: '/shots/daw-edit.jpg', t: 'Intrepid DAW: a full song on the timeline' },
+      { src: '/shots/daw-mix.jpg', t: 'Intrepid DAW: the mixer' },
+      { src: '/shots/daw-rack.jpg', t: 'Intrepid DAW: the drum machine' },
+      { src: '/shots/daw-roll.jpg', t: 'Intrepid DAW: the piano roll' },
+      { src: '/shots/daw-fx.jpg', t: 'Intrepid DAW: vocal effects' },
+    ],
+    link: { url: 'https://intrepiddaw.com', label: 'Try it free at intrepiddaw.com' },
   },
   {
-    id: 'moneyprinter',
-    name: 'Money Printer AI',
-    kicker: 'Videos without a camera',
-    text: 'Make videos with AI: your AI avatar presents a script generated for you, and out comes a finished, polished edit. Nothing to film and nothing to edit. You do not have to do a thing.',
-    shot: '/shots/studio-money-printer.jpg',
+    id: 'content101',
+    name: 'Content 101',
+    kicker: 'A creator school with its own toolkit',
+    text: 'Where creators learn and make. The Lecture Hall teaches and The Lab does the work: shorts from long videos, captions, upscaling, relighting, color grading, a live camera coach and a planner, all in one place.',
+    points: ['Shorts and captions', 'Upscale, sharpen and relight', 'Split a song into stems', 'A live camera coach'],
+    shots: [
+      { src: '/shots/c101-portal.jpg', t: 'Content 101: the Student Portal' },
+      { src: '/shots/c101-focus.jpg', t: 'Content 101 Focus: a soft face, sharpened (before and after)' },
+      { src: '/shots/c101-shorts.jpg', t: 'Content 101 Shorts: a long video, cut into clips' },
+      { src: '/shots/c101-relight.jpg', t: 'Content 101 Relight' },
+      { src: '/shots/c101-coach.jpg', t: 'Content 101 Camera Coach' },
+    ],
+    link: { url: 'https://content101.app', label: 'Sign up at content101.app' },
+  },
+  {
+    id: 'studio',
+    name: 'The Studio',
+    kicker: 'My AI editing system',
+    text: 'Drop in a raw take, or let an AI avatar present, and it hands back a finished video. It hears every word, plans the visuals, builds the 3D animation, then adds the captions and sound.',
+    points: ['Raw take in, finished video out', 'Custom 3D and motion graphics', 'Captions and sound design', 'AI avatars when there is no footage'],
+    shots: [
+      { src: '/shots/studio-mission.jpg', t: 'The Studio: Mission Control' },
+      { src: '/shots/studio-money-printer.jpg', t: 'The Studio: Money Printer AI' },
+    ],
+  },
+  {
+    id: 'violet',
+    name: 'Science with Violet',
+    kicker: 'A 3D science world for kids',
+    text: 'Free science games that run in the browser, made to go with the Science with Violet video show. Kids create their own scientist, fly to other planets, mix potions and build a lab, and learn real science along the way.',
+    points: ['Space Explorers, a 3D adventure', 'Potion Lab with 13 reactions', 'Build your own science lab', 'Experiments to try at home'],
+    shots: [
+      { src: '/shots/violet-home.jpg', t: 'Science with Violet: Planet Violet' },
+      { src: '/shots/violet-lab.jpg', t: 'Science with Violet: the Potion Lab' },
+      { src: '/shots/violet-games.jpg', t: 'Science with Violet: the arcade' },
+    ],
+    link: { url: 'https://sciencewithviolet.com', label: 'Play at sciencewithviolet.com' },
   },
 ];
 
-// no links: visitors read about each app and see the pictures, they never open the apps themselves
-export type Build = { id: string; name: string; kicker: string; text: string; points?: string[]; shots?: { src: string; t: string }[] };
+// one finished edit from The Studio, to play with sound
+export const EDIT = { id: 'edit-bernard-3dstudio', title: 'One Twenty Property Care', note: 'A finished edit, starring my dad' };
 
-// The bigger systems Bernard built (the ones with screenshots get a full feature row)
+// The tools Bernard built for his own productions (a tab each)
 export const BUILDS: Build[] = [
   {
     id: 'ro3d',
@@ -127,7 +122,7 @@ export const BUILDS: Build[] = [
     id: 'previs',
     name: 'PreVis Studio',
     kicker: 'Virtual production on a laptop',
-    text: 'A portable, fully offline previs and virtual-production studio for the Mac. Build a 3D set, key live green screen straight from capture cards, match the real lens and camera height, switch cameras like an ATEM with ISO recording, and hand DaVinci Resolve clean plates and edit points.',
+    text: 'A portable, fully offline previs and virtual-production studio for the Mac. Build a 3D set, key live green screen straight from capture cards, match the real lens and camera height, switch cameras like an ATEM with ISO recording, and hand DaVinci Resolve clean plates and edit points. It comes free with Content 101.',
     points: ['3D sets with props and talent', 'Live chroma key from capture cards', 'Multiview switching and ISO record', 'Auto floor and camera calibration'],
     shots: [
       { src: '/shots/previs-subway.jpg', t: 'PreVis Studio: live talent keyed into a subway set' },
@@ -158,7 +153,7 @@ export const COMPANY = {
   since: 'Incorporated at the end of 2019',
   text: [
     'At the end of 2019 I made it official and incorporated my own production company, Intrepid Media Giant, LLC.',
-    'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, the Studio and Content 101.',
+    'It is the home of everything on this page: music videos and cyphers, podcasts, brand endorsements, virtual production, Intrepid DAW, Content 101 and the Studio.',
   ],
   bts: [
     { src: '/photos/bts-pressers-stage.jpg', t: 'The Pressers Draft shoot on the green screen stage' },
@@ -222,7 +217,7 @@ export const STORY = [
   { when: '2021 – 2024', title: 'Virtual production, MyStudio Montrose', text: 'Green screen and virtual production with Unreal Engine, Ultimatte and live capture.' },
   { when: '2021 – now', title: 'Head of Production, Living Your Life Without Limits', text: 'I run the media for Shannon Jackson, RN: filming, editing and publishing the show.' },
   { when: '2024 – now', title: 'A founder of Pressers Radio', text: 'One of the founders and Head of Production: Heat Check, radio sessions, cyphers and the Pressers Draft.' },
-  { when: 'Now', title: 'Video systems developer', text: 'I build the systems that make video: an AI editing studio, a creator school, a garment studio and a virtual production suite.' },
+  { when: 'Now', title: 'Building my own software', text: 'A free recording studio, a creator school, an AI editing system, science games for kids and the tools I use on my own shoots.' },
 ];
 
 // Community and training

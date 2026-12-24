@@ -43,9 +43,6 @@ html { background: #07070a; }
   -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 6s ease-in-out infinite; }
 @keyframes shine { 0%, 100% { background-position: 100% 0 } 50% { background-position: 0 0 } }
 
-/* the pipeline's travelling light */
-.flow-line { background: linear-gradient(90deg, transparent, #f5c84c, transparent); background-size: 30% 100%; background-repeat: no-repeat; animation: flow 3.2s linear infinite; }
-@keyframes flow { from { background-position: -30% 0 } to { background-position: 130% 0 } }
 
 .rec { animation: rec 1.4s ease-in-out infinite; }
 
@@ -55,5 +52,5 @@ html { background: #07070a; }
 @keyframes rec { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
 
 @media (prefers-reduced-motion: reduce) {
-  .grain::after, .aurora, .marquee-track, .text-shine, .flow-line, .rec, .bot-walk { animation: none !important; }
+  .grain::after, .aurora, .marquee-track, .text-shine, .rec, .bot-walk { animation: none !important; }
 }

@@ -9,10 +9,7 @@ import { WorkItem } from './types';
 import { Nav } from './components/Nav';
 import { Hero } from './components/Hero';
 import { Clients } from './components/Clients';
-import { Studio } from './components/Studio';
-import { Edits } from './components/Edits';
-import { Content101 } from './components/Content101';
-import { Builds } from './components/Builds';
+import { Creations } from './components/Creations';
 import { Shows } from './components/Shows';
 import { Work } from './components/Work';
 import { Company } from './components/Company';
@@ -30,10 +27,7 @@ export default function App() {
         <Hero />
         <Clients />
         <Story />
-        <Studio />
-        <Edits />
-        <Content101 />
-        <Builds />
+        <Creations />
         <Company />
         <Shows onPlay={setActive} />
         <Work onPlay={setActive} />
